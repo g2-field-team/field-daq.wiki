@@ -1,15 +1,18 @@
 #Fluxgates
 
-The fluxgate front end reads out three channels each from four semi-mobile fluxgate probes. (Perhaps links to database to record their positions and orientations?)
+The fluxgate front end reads out three channels each from four semi-mobile fluxgate probes. (Perhaps links to database to record their positions and orientations?) It will acquire from a PCIe DAQ board attached the frontend computer.
 
 ##Specifications
 
 ###Data rates, volumes, and types
 
-* Data types are arrays of floats along with a header with the start time, date, data rate, and any additional parameters.
-* Each channel acquires at 10 kSamples/sec, which leads to 40 kB/channel/sec. Number of channels total is flexible, but no more than 32, for a data rate under 1.28 MB/sec (likely ~1/2 that)
-* Data can be averaged at the backend before being stored. Bins of 10 give an effective sample rate of 1 kSamples/sec, 4 kB/channel/sec, and under 128 kB/sec total. Assuming 24/7 uptime, this gives ~4 TB per year of stored data.
+* Data types are arrays of floats along with a header with the start time, date, data rate/size, and any additional parameters.
+* Each channel acquires at 8 kSamples/channel/sec, which leads to 32 kB/channel/sec. Number of channels total is flexible, but no more than 32, for a data rate under 1.0248 MB/sec (only 16 channels currently planned, 512 kB/sec)
+* Data binned and averaged at frontend before being passed to backend. Bin down to effective sample rate of 2 kSamples/channel/sec. Assuming 24/7 uptime and 16 channels, this leads to ~4 TB per year stored.
 
 ###Data integrity, quality control, and alarms
+
+* Data integrity should be maintained with ECC memory.
+* more
 
 ###Online histograms, trend plots, and control pages
