@@ -13,6 +13,13 @@ The fluxgate front end reads out three channels each from four semi-mobile fluxg
 ###Data integrity, quality control, and alarms
 
 * Data integrity should be maintained with ECC memory.
-* more
+* System check alarms:
++ channel going to rails
++ excessive variance in measurement 
++ communications problems or loss of communication
+* Field alarms:
++ excessive levels of 15/60 Hz or other AC components
++ high rates of field drift
++ large field steps
 
 ###Online histograms, trend plots, and control pages
