@@ -69,11 +69,11 @@ ULong_t timestamp;
 Double_t x;
 Double_t y;
 Double_t z;
-}
+};
 
 const char * const point_str_root = "timestamp/U:x/D:y/D:z/D";
 
-const char * const point_str_midas = {
+const char * const point_str_midas[] = {
 "[.]",\
 "timestamp = DWORD : 0",\
 "x = DOUBLE : 0",\
