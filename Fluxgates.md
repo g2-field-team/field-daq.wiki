@@ -14,12 +14,15 @@ The fluxgate front end reads out three channels each from four semi-mobile fluxg
 
 * Data integrity should be maintained with ECC memory.
 * System check alarms:
-+ channel going to rails
-+ excessive variance in measurement 
-+ communications problems or loss of communication
+     + channel going to rails
+     + excessive variance in measurement 
+     + communications problems or loss of communication
 * Field alarms:
-+ excessive levels of 15/60 Hz or other AC components
-+ high rates of field drift
-+ large field steps
+     + excessive levels of 15/60 Hz or other AC components
+     + high rates of field drift
+     + large field steps
 
 ###Online histograms, trend plots, and control pages
+
+* Time domain plot - combine last several events to form a time domain plot spanning approximately the last hour. Bin and average down to 1 Hz for this plot.
+* Frequency domain plot - weighted average last several events' FFTs.
