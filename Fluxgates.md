@@ -26,3 +26,10 @@ The fluxgate front end reads out three channels each from four semi-mobile fluxg
 
 * Time domain plot - combine last several events to form a time domain plot spanning approximately the last hour. Bin and average down to 1 Hz for this plot.
 * Frequency domain plot - weighted average last several events' FFTs.
+
+##Frontend
+
+###Requirements
+
+* NIDAQmx Base 15.0 --- installs to /usr/local/natinst/nidaqmxbase
+* will need to modify Makefile to reference this location for header files
