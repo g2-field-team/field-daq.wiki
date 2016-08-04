@@ -1,4 +1,7 @@
 Welcome to the field-daq wiki!
+## Getting Started
+- [Installation](https://github.com/g2-field-team/field-daq/wiki/Installation)
+- [Examples](https://github.com/g2-field-team/field-daq/wiki/Examples)
 
 ## Front-Ends
 - [3He Probe](https://github.com/g2-field-team/field-daq/wiki/3He-Probe)
