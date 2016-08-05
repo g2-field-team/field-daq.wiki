@@ -1,4 +1,4 @@
-# Installation (Under Development)
+# Dependency Installation (Under Development)
 
 ## Development Environment
 I recommend using SLF6 as your development environment.  That way you can be sure everything will run fine on the final DAQ machines. You can set this up as a virtual machine ([Virtual Box](https://www.virtualbox.org/wiki/Downloads) + [SLF6.iso](https://fermilinux.fnal.gov/)).  Let me know if you have any issues and I can try to help.  One caveat, I had trouble getting the guest additions to work with this distro, [this page](http://www.jianshu.com/p/863bea519106) was very helpful in resolving these issues.
@@ -17,7 +17,7 @@ In the field-daq repository, I wrote installation scripts for the core component
 
 ```bash
 cd ~/Applications/field-daq/common/scripts
-./install.sh
+sudo ./install.sh
 ```
 
 The main script executes all installation scripts in the install.d subdirectory.  These perform the following:
@@ -27,4 +27,4 @@ The main script executes all installation scripts in the install.d subdirectory.
 - Download and install MIDAS/ROME
 
 Note: you need an active kerberos ticket to access the gm2midas repository that contains MIDAS/ROME.
-Also note: this may take a while since we are compiling ROOT from scratch.
+Also note: this may take a while since we are compiling ROOT and boost from scratch.
