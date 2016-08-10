@@ -18,10 +18,11 @@ git checkout develop
 In the field-daq repository, I wrote installation scripts for the core components needed to install ROOT/MIDAS/ROME and compile the example front-end.  Make sure you clone the repo first, and then you'll need to add yourself to the sudoers list.  Add yourself as a sudoer like this: `su root`, `visudo` (yes it's vi), toward the bottom underneath a commented out "%wheel   ALL(ALL)  ALL" add the same line but sub the first part for your username.  You'll also want to find the Defaults section and add `Defaults env_keep += "HOME", so that we install to the Packages directory.  Then to save and exit in vi press: ESC, :wq, ENTER.  Now you can install the dependencies.
 
 ### Set up kerberos
-You need to copy the FNAL krb5.conf file.  The following command should set the configuration, then you need to run kinit <fnal-user>@FNAL.GOV.
+You need to config kerberos with the FNAL krb5.conf file.  The following script should set the configuration, then you need to run kinit <fnal-user>@FNAL.GOV.
 
 ```bash
-sudo wget http://computing.fnal.gov/authentication/krb5conf/Linux/krb5.conf -O /etc/krb5.conf
+cd common/scripts
+sudo ./get-fnal-krb5conf.conf
 ```
 
 ## Dependency Installation
