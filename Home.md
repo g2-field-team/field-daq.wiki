@@ -1,6 +1,6 @@
 Welcome to the field-daq wiki!
 ## Getting Started
-- [Dependency Installation](https://github.com/g2-field-team/field-daq/wiki/Dependency-Installation)
+- [Dependencies](https://github.com/g2-field-team/field-daq/wiki/Dependencies)
 - [Examples](https://github.com/g2-field-team/field-daq/wiki/Examples)
 
 ## Front-Ends
