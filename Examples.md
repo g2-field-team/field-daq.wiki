@@ -1,4 +1,4 @@
-# Front-end Example (Under Development)
+# Front-end Example
 
 Use this as a reference with the [example source code](https://github.com/g2-field-team/field-daq/tree/develop/common/examples/midas-frontend).  Make sure you've [installed dependencies](https://github.com/g2-field-team/field-daq/wiki/Development-Setup) like boost, ROOT, MIDAS, etc. first.
 
