@@ -13,7 +13,7 @@ git checkout develop
 ```
 
 ## Dependency Installation
-In the field-daq repository, I wrote installation scripts for the core components needed to install ROOT/MIDAS/ROME and compile the example front-end.  Make sure you clone the repo first, and then you'll need to add yourself to the sudoers list.  Add yourself as a sudoer like this: `su root`, `visudo` (yes it's vi), toward the bottom underneath a commented out "%wheel   ALL(ALL)  ALL" add the same line but sub the first part for your username.  Then to save and exit in vi press: ESC, :wq, ENTER.  Now you can install the dependencies.
+In the field-daq repository, I wrote installation scripts for the core components needed to install ROOT/MIDAS/ROME and compile the example front-end.  Make sure you clone the repo first, and then you'll need to add yourself to the sudoers list.  Add yourself as a sudoer like this: `su root`, `visudo` (yes it's vi), toward the bottom underneath a commented out "%wheel   ALL(ALL)  ALL" add the same line but sub the first part for your username.  You'll also want to find the Defaults section and add `Defaults env_keep += "HOME", so that we install to the Packages directory.  Then to save and exit in vi press: ESC, :wq, ENTER.  Now you can install the dependencies.
 
 ```bash
 cd ~/Applications/field-daq/common/scripts
