@@ -21,7 +21,7 @@ In the field-daq repository, I wrote installation scripts for the core component
 You need to config kerberos with the FNAL krb5.conf file.  The following script should set the configuration, then you need to run kinit <fnal-user>@FNAL.GOV.
 
 ```bash
-cd common/scripts
+cd ~/Applications/field-daq/common/scripts
 sudo ./get-fnal-krb5conf.conf
 ```
 
@@ -40,3 +40,8 @@ The main script executes all installation scripts in the install.d subdirectory.
 - Download and install ROOT from source
 - Download and install MIDAS/ROME
 
+A few notes, for those that need to add similar scripts.  I've prefaced the scripts with two digits, 00-99, where 00-49 are executed with sudo and 50-99 are not.  The scripts are executed in number order and multiple scripts can have the same number as long as the don't depend on each other somehow.  The scripts that need sudo are the ones installing things system wide into /usr/local.  I've gone with the convention of downloading git repos to /usr/local/opt which isn't quite the intended purpose, but it works for now.  
+
+In the future much of this might be taken care of with cvmfs/ups, but the computing team are in a possible transition period where they may go from ups to spack or some other package manager, so I think until the dust settles on that decision we should work without dependence on that.
+
+If you have any questions about adding/writing dependency install scripts email me, mwsmith2@uw.edu.
