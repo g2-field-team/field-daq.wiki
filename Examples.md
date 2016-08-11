@@ -38,11 +38,21 @@ NULL };
 
 Now we are into the example [front-end file](https://github.com/g2-field-team/field-daq/blob/develop/common/examples/midas-frontend/src/simple_frontend.cxx).
 
-### Front-end Name and Bank
+### Front-end Name and Bank Name
 This will be used in the MIDAS equipment and ODB paths, so I recommend just setting as a constant like I do in line 30.  Each front-end can have multiple MIDAS banks that it writes which I also define at the top in line 30.  This must be a 4 character c-style string. Try to make it sensible if you can, but 4 letters isn't a lot to work with.
 
-### Equipment List
+### Bank List
+The Bank List starts on line 34, and is only necessary if you are using structs instead of simple data types.  In our instance, we define a point as a struct. Here is the code from the example.
 
+```c++
+BANK_LIST trigger_bank_list[] = {
+  {bank_name, TID_STRUCT, sizeof(g2::point_t), g2::point_str_midas}
+  ,
+  {""}
+};
+```
+
+### Equipment List
 The equipment definition starts on line 79 (see [here](https://midas.triumf.ca/MidasWiki/index.php/Equipment_List_Parameters).  This is used internally by MIDAS in initializing the front-end.  In order, the parameters in the example front-end's equipment list do:
 
 - set the front-end name to "Simple Frontend"
