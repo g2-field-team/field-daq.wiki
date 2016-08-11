@@ -55,6 +55,32 @@ BANK_LIST trigger_bank_list[] = {
 ### Equipment List
 The equipment definition starts on line 79 (see [here](https://midas.triumf.ca/MidasWiki/index.php/Equipment_List_Parameters).  This is used internally by MIDAS in initializing the front-end.  In order, the parameters in the example front-end's equipment list do:
 
+```c++
+EQUIPMENT equipment[] = 
+    {
+      {FRONTEND_NAME,   // equipment name 
+       { 10, 0,         // event ID, trigger mask 
+         "SYSTEM",      // event buffer (used to be SYSTEM)
+         EQ_POLLED,     // equipment type 
+         0,             // not used 
+         "MIDAS",       // format 
+         TRUE,          // enabled 
+         RO_RUNNING,    // read only when running 
+         100,           // poll for 10ms 
+         0,             // stop run after this event limit 
+         0,             // number of sub events 
+         0,             // don't log history 
+         "", "", "",
+       },
+       read_trigger_event,      // readout routine 
+      },
+      
+      {""}
+    };
+
+}
+```
+
 - set the front-end name to "Simple Frontend"
 - set the event_id to 10, used to group event in Logger
 - set the channel mask to 0, used to filter events into data channels
