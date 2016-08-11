@@ -1,4 +1,4 @@
-# Front-end Example
+# Front-end
 
 Use this as a reference with the [example source code](https://github.com/g2-field-team/field-daq/tree/develop/common/examples/midas-frontend).  Make sure you've [installed dependencies](https://github.com/g2-field-team/field-daq/wiki/Development-Setup) like boost, ROOT, MIDAS, etc. first.
 
@@ -111,4 +111,4 @@ There are several functions that the user need to define for the front-end. I've
   - end_of_run() - nothing (any last details to clean up before the next run)
 - frontend_exit() - nothing (clear all allocated parameters and data)
 
-# Analyzer Example (Under Development)
+# Analyzer (Under Development)
