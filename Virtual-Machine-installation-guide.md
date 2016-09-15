@@ -35,13 +35,17 @@ After all the selections, wait until the installation is done, and “reboot”
 It will allow you to use mouse integration, share folder to your host, and etc. Just download the iso file, mount it to your system. A dialog window will pop up asking you whether to install automatically. Choose yes and proceed. You can also decline the auto install, and then go to the folder to run the run file.
 
 11: Configure ssh server
+
 11.1: sshd should been installed already, if not, yum install openssl-server
-11.2: Change your /etc/ssh/sshd_config
+
+11.2: Change your ```/etc/ssh/sshd_config```
 * Comment all Kerberos lines
 * Change PasswordAuthentication to yes
 * You can configure it in otherways if you know what you are doing. It can be configured that computer who has a key do not need password to connect
+
 11.3: Change your /etc/hosts.allow
 * Uncomment the line
-sshd: ALL
+```sshd: ALL```
+
 11.4:  run 
-sudo service sshd restart
+```sudo service sushi restart```
