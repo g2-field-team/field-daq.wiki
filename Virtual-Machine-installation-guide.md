@@ -44,12 +44,17 @@ After installing the guest additions, you can also activate options in the Virtu
 
 11: Add yourself as a sudoer
 * Use root user (in terminal):
-```su root```
 
-* Edit file ```/etc/sudoers``
-```vim /etc/sudoers```
+     ```su root```
+
+* Edit file ```/etc/sudoers```
+
+     ```vim /etc/sudoers```
+
 * Uncomment line 105. After this, it will look like
-```%wheel	ALL=(ALL)		ALL```
+
+     ```%wheel	ALL=(ALL)		ALL```
+
 * Exit the su mode
 * Through GUI, go to System->Administration->Users and Groups. Double click your user line, and a dialog window will pop up.  Choose “Groups” tab, check the “wheel” box, click “OK”
 * Log out and log in.
