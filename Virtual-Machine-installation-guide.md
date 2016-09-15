@@ -25,3 +25,24 @@ Some key selections
 After all the selections, wait until the installation is done, and “reboot”
 
 7: This is the first time you boot the VM, it will ask you to create users. Kdump is not essential. It may tell you “Not enough memory” if you didn’t allocate enough memory for the VM. Then it will be at the login screen. Use your username and password to login.
+
+8: If you didn’t change any network settings in VB for your virtual machine, it should use NAT as the adapter type. In Scientific Linux, network is by default OFF. You need to click the network icon in the upper panel, and select “System eth0”. Then the VM  is connected to the internet if your host system is connected to internet through either LAN and Wifi. To make it auto connect, right click the network icon, edit connection, choose “system eth0”, edit, check the “connect automatically” box.
+
+9: DO NOT UPDATE YOUR SYSTEM
+
+10: (Optional) install the virtual box guest additions (an iso file)
+<http://download.virtualbox.org/virtualbox/5.1.4/>
+It will allow you to use mouse integration, share folder to your host, and etc. Just download the iso file, mount it to your system. A dialog window will pop up asking you whether to install automatically. Choose yes and proceed. You can also decline the auto install, and then go to the folder to run the run file.
+
+11: Configure ssh server
+11.1: sshd should been installed already, if not, yum install openssl-server
+11.2: Change your /etc/ssh/sshd_config
+* Comment all Kerberos lines
+* Change PasswordAuthentication to yes
+* You can configure it in otherways if you know what you are doing. It can be configured that computer who has a key do not need password to connect
+11.3: Change your /etc/hosts.allow
+* Uncomment the line
+sshd: ALL
+11.4:  run 
+sudo service sshd restart
+
