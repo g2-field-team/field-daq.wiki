@@ -61,11 +61,11 @@ After installing the guest additions, you can also activate options in the Virtu
 ```yum install openssl-server```
 
 * Change your ```/etc/ssh/sshd_config```
-1. Comment all Kerberos lines
-1. Change PasswordAuthentication to yes
-1. You can configure it in otherways if you know what you are doing. It can be configured that computer who has a key do not need password to connect
+    Comment all Kerberos lines
+    Change PasswordAuthentication to yes
+    You can configure it in otherways if you know what you are doing. It can be configured that computer who has a key do not need password to connect
 
 * Change your ```/etc/hosts.allow```, Uncomment the line
 ```sshd: ALL```
 
-11.4:  run ```sudo service sshd restart```
+* run ```sudo service sshd restart```
