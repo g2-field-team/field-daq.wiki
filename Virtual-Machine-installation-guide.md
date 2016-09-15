@@ -61,6 +61,7 @@ After installing the guest additions, you can also activate options in the Virtu
 ```yum install openssl-server```
 
 * Change your ```/etc/ssh/sshd_config```
+
      -Comment all Kerberos lines
 
      -Change PasswordAuthentication to yes
