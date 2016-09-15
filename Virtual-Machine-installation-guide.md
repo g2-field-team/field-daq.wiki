@@ -62,7 +62,9 @@ After installing the guest additions, you can also activate options in the Virtu
 
 * Change your ```/etc/ssh/sshd_config```
      -Comment all Kerberos lines
+
      -Change PasswordAuthentication to yes
+
      -You can configure it in otherways if you know what you are doing. It can be configured that computer who has a key do not need password to connect
 
 * Change your ```/etc/hosts.allow```, Uncomment the line
