@@ -48,4 +48,4 @@ It will allow you to use mouse integration, share folder to your host, and etc. 
 ```sshd: ALL```
 
 11.4:  run 
-```sudo service sushi restart```
+```sudo service sshd restart```
