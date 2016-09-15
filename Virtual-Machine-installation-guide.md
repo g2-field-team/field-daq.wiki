@@ -1,4 +1,4 @@
-# Download Virtual Box and Scientific Linux 6 install media
+## Download Virtual Box and Scientific Linux 6 install media
 
 1: Download and install VirtualBox 5.1.4 on your computer
 <https://www.virtualbox.org/wiki/Downloads>
@@ -8,7 +8,7 @@ Choose the install package for your host system (Not VM!!), and follow the guide
 <http://linux1.fnal.gov/download/slf6.7/>
 Choose “install.DVD.x86_64/”, and the .iso disk image will be downloaded. Wait until the .iso file is downloaded. It may take a while since it is big.
 
-# Create new virtual machine
+## Create new virtual machine
 
 3: Open VirtualBox (VB), click “New” to create a new virtual machine. Choose any name you want, Type should be “Linux”, Version should be “Red Hat (64-bit)”. (My example is based on Mac OS. Windows users may see a different menu layout, but the key settings are the same.)
 
@@ -30,7 +30,7 @@ After all the selections, wait until the installation is done, and “reboot”
 
 7: This is the first time you boot the VM, it will ask you to create users. Kdump is not essential. It may tell you “Not enough memory” if you didn’t allocate enough memory for the VM. Then it will be at the login screen. Use your username and password to login.
 
-# Configure the new virtual machine
+## Configure the new virtual machine
 
 8: If you didn’t change any network settings in VB for your virtual machine, it should use NAT as the adapter type. In Scientific Linux, network is by default OFF. You need to click the network icon in the upper panel, and select “System eth0”. Then the VM  is connected to the internet if your host system is connected to internet through either LAN and Wifi. To make it auto connect, right click the network icon, edit connection, choose “system eth0”, edit, check the “connect automatically” box.
 
@@ -42,18 +42,30 @@ It will allow you to use mouse integration, share folder to your host, and etc. 
 
 After installing the guest additions, you can also activate options in the Virtual Box like bidirectional copy/paste, shared folder, etc. Find these options in "Settings" for your VM.
 
-11: Configure ssh server
+11: Add yourself as a sudoer
+* Use root user (in terminal):
+```su root```
 
-11.1: sshd should been installed already, if not, yum install openssl-server
+* Edit file ```/etc/sudoers``
+```vim /etc/sudoers```
+* Uncomment line 105. After this, it will look like
+```%wheel	ALL=(ALL)		ALL```
+* Exit the su mode
+* Through GUI, go to System->Administration->Users and Groups. Double click your user line, and a dialog window will pop up.  Choose “Groups” tab, check the “wheel” box, click “OK”
+* Log out and log in.
+* In terminal, try ```sudo bash``` to see if you can access root.
 
-11.2: Change your ```/etc/ssh/sshd_config```
-* Comment all Kerberos lines
-* Change PasswordAuthentication to yes
-* You can configure it in otherways if you know what you are doing. It can be configured that computer who has a key do not need password to connect
+12: Configure ssh server
 
-11.3: Change your /etc/hosts.allow
-* Uncomment the line
+* sshd should been installed already, if not, 
+```yum install openssl-server```
+
+* Change your ```/etc/ssh/sshd_config```
+* * Comment all Kerberos lines
+* * Change PasswordAuthentication to yes
+* * You can configure it in otherways if you know what you are doing. It can be configured that computer who has a key do not need password to connect
+
+* Change your ```/etc/hosts.allow``` ,Uncomment the line
 ```sshd: ALL```
 
-11.4:  run 
-```sudo service sshd restart```
+11.4:  run ```sudo service sshd restart```
