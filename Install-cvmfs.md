@@ -40,6 +40,7 @@ Add gm2.opensciencegrid.org.conf to '''etc/cvmfs/config.d''', it should contain
 * Mount the CVMFS for gm2
 
     `sudo mount -t cvmfs gm2.opensciencegrid.org /cvmfs/gm2.opensciencegrid.org`
+
 You can also make a script for this command for future use.
 
 3: For more information, checkout
