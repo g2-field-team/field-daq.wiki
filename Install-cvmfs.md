@@ -1,12 +1,12 @@
 1: Making a directory for mounting
-    sudo mkdir –p /cvmfs/gm2.opensciencegrid.org
+     sudo mkdir –p /cvmfs/gm2.opensciencegrid.org
 2: Following these instructions to install CVMFS
 * Install EPEL
-    sudo rpm -Uvh https://dl.fedoraproject.org/pub/epel/epel-release-latest-6.noarch.rpm
+     sudo rpm -Uvh https://dl.fedoraproject.org/pub/epel/epel-release-latest-6.noarch.rpm
 * Install the Yum priorities package
-    sudo yum install yum-plugin-priorities
+     sudo yum install yum-plugin-priorities
 * Install OSG Repositories
-    sudo rpm –Uvh https://repo.grid.iu.edu/osg/3.3/osg-3.3-el6-release-latest.rpm
+     sudo rpm –Uvh https://repo.grid.iu.edu/osg/3.3/osg-3.3-el6-release-latest.rpm
 * Install CVMFS
     sudo yum install org-oasis
 * Configure Fuse: Create or edit /etc/fuse.conf. It should contain a line:
