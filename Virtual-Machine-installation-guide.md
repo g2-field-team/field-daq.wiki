@@ -63,7 +63,8 @@ After installing the guest additions, you can also activate options in the Virtu
 12: Configure ssh server
 
 * sshd should been installed already, if not, 
-```yum install openssl-server```
+
+```yum install openssh-server```
 
 * Change your ```/etc/ssh/sshd_config```
 
