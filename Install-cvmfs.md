@@ -22,7 +22,7 @@
     `user_allow_other`
 * Configure CVMFS: 
 
-(1) Create or edit `/etc/cvmfs/default.local`. Its contents should be
+Create or edit `/etc/cvmfs/default.local`. Its contents should be
 
      #Pull repositories that are in /cvmfs/*.* 
      CVMFS_REPOSITORIES="gm2.opensciencegrid.org"  
@@ -31,8 +31,9 @@
      # Expand quota (units in MB) 
      CVMFS_QUOTA_LIMIT=20000 
 
-(2) Backup existing file(s) in '''/etc/cvmfs/config.d''' and delete them
-(3) Add gm2.opensciencegrid.org.conf to '''etc/cvmfs/config.d''', it should contain
+Backup existing file(s) in '''/etc/cvmfs/config.d''' and delete them
+
+Add gm2.opensciencegrid.org.conf to '''etc/cvmfs/config.d''', it should contain
 
     `CVMFS_SERVER_URL="http://cvmfs-s1bnl.opensciencegrid.org:8000/cvmfs/@fqrn@;http://cvmfs-s1fnal.opensciencegrid.org:8000/cvmfs/@fqrn@;http://cvmfs-s1goc.opensciencegrid.org:8000/cvmfs/@fqrn@"`
 
