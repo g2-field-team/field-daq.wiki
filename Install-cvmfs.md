@@ -5,10 +5,10 @@
 
 * Install EPEL
 
-      sudo rpm -Uvh https://dl.fedoraproject.org/pub/epel/epel-release-latest-6.noarch.rpm
+    `` sudo rpm -Uvh https://dl.fedoraproject.org/pub/epel/epel-release-latest-6.noarch.rpm``
 * Install the Yum priorities package
 
-      sudo yum install yum-plugin-priorities
+     sudo yum install yum-plugin-priorities
 * Install OSG Repositories
 
      sudo rpm –Uvh https://repo.grid.iu.edu/osg/3.3/osg-3.3-el6-release-latest.rpm
