@@ -18,6 +18,6 @@ qualifier example: `e7:prof` , `e8:debug`
 
 `setup gm2 v6_04_00 -q prof`
 
-### Use ups to setup environment for root (v5.34)
+### Use ups to setup environment for root (v5.34.25)
 
 `setup root v5_34_25 -q e7:prof`
