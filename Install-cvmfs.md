@@ -45,6 +45,6 @@ https://cdcvs.fnal.gov/redmine/projects/g-2/wiki/CVMFS
 
 https://twiki.grid.iu.edu/bin/view/Documentation/Release3/InstallCvmfs
 
-4: After mounting the gm2 CVMFS, the directory '''/cvmfs/gm2.opensciencegrid.org should contain '''
+4: After mounting the gm2 CVMFS, the directory `/cvmfs/gm2.opensciencegrid.org` should contain
 
     README  log  prod  prod7
