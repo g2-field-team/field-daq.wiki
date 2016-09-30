@@ -1,7 +1,7 @@
-1: Making a directory for mounting
+1. Making a directory for mounting
 
    `sudo mkdir –p /cvmfs/gm2.opensciencegrid.org`
-2: Following these instructions to install CVMFS
+2. Following these instructions to install CVMFS
 
 * Install EPEL
 
@@ -39,12 +39,13 @@
     `sudo mount -t cvmfs gm2.opensciencegrid.org /cvmfs/gm2.opensciencegrid.org`
 You can also make a script for this command for future use.
 
-3: For more information, checkout
+3. For more information, checkout
 
 https://cdcvs.fnal.gov/redmine/projects/g-2/wiki/CVMFS
 
 https://twiki.grid.iu.edu/bin/view/Documentation/Release3/InstallCvmfs
 
-4: After mounting the gm2 CVMFS, the directory `/cvmfs/gm2.opensciencegrid.org` should contain
+4. After mounting the gm2 CVMFS, the directory `/cvmfs/gm2.opensciencegrid.org` should contain
 
     README  log  prod  prod7
+
