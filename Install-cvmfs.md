@@ -12,7 +12,7 @@
     `sudo yum install yum-plugin-priorities`
 * Install OSG Repositories
 
-     `sudo rpm –Uvh https://repo.grid.iu.edu/osg/3.3/osg-3.3-el6-release-latest.rpm`
+     `sudo rpm -Uvh https://repo.grid.iu.edu/osg/3.3/osg-3.3-el6-release-latest.rpm`
 * Install CVMFS
 
     `sudo yum install org-oasis`
