@@ -1,7 +1,6 @@
 1: Making a directory for mounting
 
      sudo mkdir –p /cvmfs/gm2.opensciencegrid.org
-
 2: Following these instructions to install CVMFS
 * Install EPEL
      sudo rpm -Uvh https://dl.fedoraproject.org/pub/epel/epel-release-latest-6.noarch.rpm
