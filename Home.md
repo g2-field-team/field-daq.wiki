@@ -1,6 +1,6 @@
 Welcome to the field-daq wiki!
 ## Getting Started
-- [Virtual Machine Setup]()
+- [Virtual Machine Setup](https://github.com/g2-field-team/field-daq/wiki/Virtual-Machine-installation-guide)
 - [Development Setup](https://github.com/g2-field-team/field-daq/wiki/Development-Setup)
 - [Examples](https://github.com/g2-field-team/field-daq/wiki/Examples)
 
