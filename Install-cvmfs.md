@@ -6,6 +6,7 @@
 * Install EPEL
 
      sudo rpm -Uvh https://dl.fedoraproject.org/pub/epel/epel-release-latest-6.noarch.rpm
+
 * Install the Yum priorities package
 
      sudo yum install yum-plugin-priorities
