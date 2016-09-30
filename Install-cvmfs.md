@@ -35,7 +35,7 @@ Backup existing file(s) in '''/etc/cvmfs/config.d''' and delete them
 
 Add gm2.opensciencegrid.org.conf to '''etc/cvmfs/config.d''', it should contain
 
-    `CVMFS_SERVER_URL="http://cvmfs-s1bnl.opensciencegrid.org:8000/cvmfs/@fqrn@;http://cvmfs-s1fnal.opensciencegrid.org:8000/cvmfs/@fqrn@;http://cvmfs-s1goc.opensciencegrid.org:8000/cvmfs/@fqrn@"`
+    CVMFS_SERVER_URL="http://cvmfs-s1bnl.opensciencegrid.org:8000/cvmfs/@fqrn@;http://cvmfs-s1fnal.opensciencegrid.org:8000/cvmfs/@fqrn@;http://cvmfs-s1goc.opensciencegrid.org:8000/cvmfs/@fqrn@"
 
 * Mount the CVMFS for gm2
 
