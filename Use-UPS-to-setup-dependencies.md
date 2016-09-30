@@ -21,3 +21,7 @@ qualifier example: `e7:prof` , `e8:debug`
 ### Use ups to setup environment for root (v5.34.25)
 
 `setup root v5_34_25 -q e7:prof`
+
+### Use UPS to setup environment for boost libary (v1.57.0)
+
+`setup boost v1_57_0 -q e7:prof`
