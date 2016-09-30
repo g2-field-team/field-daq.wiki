@@ -16,7 +16,7 @@
      `sudo rpm -Uvh https://repo.grid.iu.edu/osg/3.3/osg-3.3-el6-release-latest.rpm`
 * Install CVMFS
 
-    `sudo yum install org-oasis`
+    `sudo yum install osg-oasis`
 * Configure Fuse: Create or edit /etc/fuse.conf. It should contain a line:
 
     `user_allow_other`
