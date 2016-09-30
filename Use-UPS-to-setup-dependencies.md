@@ -6,6 +6,18 @@ Source script everytime you open a new terminal window
 
 `. /cvmfs/gm2.opensciencegrid.org/prod/g-2/setup`
 
-### Use ups to setup environment for running gm2
+### Syntax of using `setup`
+
+`setup ProductName version -q qualifier`
+
+version format: `vxx_xx_xx`
+
+qualifier example: `e7:prof` , `e8:debug`
+
+### Use ups to setup environment for running gm2 (v6)
 
 `setup gm2 v6_04_00 -q prof`
+
+### Use ups to setup environment for root (v5.34)
+
+`setup root v5_34_25 -q e7:prof`
