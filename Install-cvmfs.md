@@ -20,7 +20,7 @@
     `user_allow_other`
 * Configure CVMFS: 
 
-(1) Create or edit `/etc/cvmfs/default.local`
+(1) Create or edit `/etc/cvmfs/default.local`. Its contents should be
 
      #Pull repositories that are in /cvmfs/*.* 
      CVMFS_REPOSITORIES="gm2.opensciencegrid.org"  
