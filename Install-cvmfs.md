@@ -5,7 +5,7 @@
 
 * Install EPEL
 
-    `` sudo rpm -Uvh https://dl.fedoraproject.org/pub/epel/epel-release-latest-6.noarch.rpm``
+    `sudo rpm -Uvh https://dl.fedoraproject.org/pub/epel/epel-release-latest-6.noarch.rpm`
 * Install the Yum priorities package
 
     `sudo yum install yum-plugin-priorities`
@@ -32,17 +32,18 @@
 (2) Backup existing file(s) in '''/etc/cvmfs/config.d''' and delete them
 (3) Add gm2.opensciencegrid.org.conf to '''etc/cvmfs/config.d''', it should contain
 
-    CVMFS_SERVER_URL="http://cvmfs-s1bnl.opensciencegrid.org:8000/cvmfs/@fqrn@;http://cvmfs-s1fnal.opensciencegrid.org:8000/cvmfs/@fqrn@;http://cvmfs-s1goc.opensciencegrid.org:8000/cvmfs/@fqrn@"
+    `CVMFS_SERVER_URL="http://cvmfs-s1bnl.opensciencegrid.org:8000/cvmfs/@fqrn@;http://cvmfs-s1fnal.opensciencegrid.org:8000/cvmfs/@fqrn@;http://cvmfs-s1goc.opensciencegrid.org:8000/cvmfs/@fqrn@"`
 
 * Mount the CVMFS for gm2
 
-    sudo mount -t cvmfs gm2.opensciencegrid.org /cvmfs/gm2.opensciencegrid.org
+    `sudo mount -t cvmfs gm2.opensciencegrid.org /cvmfs/gm2.opensciencegrid.org`
 You can also make a script for this command for future use.
 
 3: For more information, checkout
 
-    https://cdcvs.fnal.gov/redmine/projects/g-2/wiki/CVMFS
-    https://twiki.grid.iu.edu/bin/view/Documentation/Release3/InstallCvmfs
+https://cdcvs.fnal.gov/redmine/projects/g-2/wiki/CVMFS
+
+https://twiki.grid.iu.edu/bin/view/Documentation/Release3/InstallCvmfs
 
 4: After mounting the gm2 CVMFS, the directory '''/cvmfs/gm2.opensciencegrid.org should contain '''
 
