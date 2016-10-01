@@ -7,6 +7,7 @@ Just a few commands gets you there.
 ```bash
 mkdir ~/Applications && cd ~/Applications
 git clone --recursive https://github.com/g2-field-team/field-daq.git
+cd field-daq
 git checkout develop
 ```
 
