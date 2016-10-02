@@ -35,4 +35,4 @@ Make sure the cvmfs is AUTOMOUNTED. To make the steps above done each time you o
     setup root v5_34_25 -q e7:prof
     setup boost v1_57_0 -q e7:prof
 
-WARNING: this will make your initialization of a new terminal window significantly slower!
+WARNING: When you first open a terminal window after booting the system (or re-running automount) this will make your initialization of a new terminal window significantly slower! The second time will be much faster.
