@@ -53,3 +53,9 @@ https://twiki.grid.iu.edu/bin/view/Documentation/Release3/InstallCvmfs
 
     README  log  prod  prod7
 
+5: Automatic mounting cvmf. Edit `/etc/auto.master`, and add a line
+
+     /cvmfs /etc/auto.cvmfs
+
+before `+auto.master`. Then run `service autofs restart` to make the change take effect. At this point, the gm2 cvmfs is mounted to `/cvmfs/gm2.opensciencegrid.org`, but the `/cvmfs` directory seems empty if you run `ls`. This does not matter, you can get access to all the contents of `/cvmfs/gm2.opensciencegrid.org` like sourcing a script inside it. To view the directory using `ls`, simply run the full command `ls -l /cvmfs/gm2.opensciencegrid.org` and from then on this directory will be shown properly.
+
