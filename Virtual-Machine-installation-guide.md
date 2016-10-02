@@ -36,6 +36,11 @@ After all the selections, wait until the installation is done, and “reboot”
 
 9: DO NOT UPDATE YOUR SYSTEM
 
+Running software update will upgrade your system to Fermi SL6.8, and this will make the openssl-devel, which mysql-devel depends on, "non-installable". You are free to run the system software update after mysql-devel is installed (after you set up the development environment for the first time). If you REALLY want to update some of the packages at this moment, remember to uncheck the following two packages when they are available. I suggest you uncheck them even after mysql-devel is installed.
+
+     Scientific Linux Fermi release files (slf-release-6.8-2)
+     Release Notes for Scientific Linux Fermi 6.8 
+
 10: (Optional) install the virtual box guest additions (an iso file)
 <http://download.virtualbox.org/virtualbox/5.1.4/>
 It will allow you to use mouse integration, share folder to your host, and etc. Just download the iso file, mount it to your system. A dialog window will pop up asking you whether to install automatically. Choose yes and proceed. You can also decline the auto install, and then go to the folder to run the run file.
