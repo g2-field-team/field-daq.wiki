@@ -36,7 +36,7 @@ After all the selections, wait until the installation is done, and “reboot”
 
 9: DO NOT UPDATE YOUR SYSTEM
 
-Running software update will upgrade your system to Fermi SL6.8, and this will make the openssl-devel, which mysql-devel depends on, "non-installable". You are free to run the system software update after mysql-devel is installed (after you set up the development environment for the first time). If you REALLY want to update some of the packages at this moment, remember to uncheck the following two packages when they are available. I suggest you uncheck them even after mysql-devel is installed.
+Running software update will upgrade your system to Fermi SL6.8, and this will make the openssl-devel, which mysql-devel depends on, "non-installable". You are free to run the system software update after mysql-devel is installed (after you set up the development environment for the first time). If you REALLY want to update some of the packages at this moment, remember to uncheck the following two packages when they are available. I suggest (not require) you uncheck them even after mysql-devel is installed.
 
      Scientific Linux Fermi release files (slf-release-6.8-2)
      Release Notes for Scientific Linux Fermi 6.8 
