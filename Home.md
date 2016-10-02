@@ -2,6 +2,7 @@ Welcome to the field-daq wiki!
 ## Getting Started
 - [Virtual Machine Setup](https://github.com/g2-field-team/field-daq/wiki/Virtual-Machine-installation-guide)
 - [Install cvmfs] (https://github.com/g2-field-team/field-daq/wiki/Install-cvmfs)
+- [Use UPS to setup dependencies](https://github.com/g2-field-team/field-daq/wiki/Use-UPS-to-setup-dependencies)
 - [Development Setup](https://github.com/g2-field-team/field-daq/wiki/Development-Setup)
 - [Examples](https://github.com/g2-field-team/field-daq/wiki/Examples)
 
