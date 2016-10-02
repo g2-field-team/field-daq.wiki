@@ -26,7 +26,9 @@ qualifier example: `e7:prof` , `e8:debug`
 
 `setup boost v1_57_0 -q e7:prof`
 
-### Modify .bashrc so that these steps are done each time you open a new terminal. Make sure the cvmfs is AUTOMOUNTED. Add the following lines to ~/.bashrc
+### Modify .bashrc 
+
+Make sure the cvmfs is AUTOMOUNTED. To make the steps above done each time you open a new terminal, add the following lines to ~/.bashrc  
 
     . /cvmfs/gm2.opensciencegrid.org/prod/g-2/setup
     setup gm2 v6_04_00 -q prof
