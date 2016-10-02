@@ -25,3 +25,10 @@ qualifier example: `e7:prof` , `e8:debug`
 ### Use UPS to setup environment for boost libary (v1.57.0)
 
 `setup boost v1_57_0 -q e7:prof`
+
+### Modify .bashrc so that these steps are done each time you open a new terminal. Make sure the cvmfs is AUTOMOUNTED. Add the following lines to ~/.bashrc
+
+    . /cvmfs/gm2.opensciencegrid.org/prod/g-2/setup
+    setup gm2 v6_04_00 -q prof
+    setup root v5_34_25 -q e7:prof
+    setup boost v1_57_0 -q e7:prof
