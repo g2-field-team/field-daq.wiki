@@ -34,3 +34,5 @@ Make sure the cvmfs is AUTOMOUNTED. To make the steps above done each time you o
     setup gm2 v6_04_00 -q prof
     setup root v5_34_25 -q e7:prof
     setup boost v1_57_0 -q e7:prof
+
+WARNING: this will make your initialization of a new terminal window significantly slower!
