@@ -69,7 +69,7 @@ After installing the guest additions, you can also activate options in the Virtu
 
 * install sshd (the ssh server) 
 
-```yum install openssh-server```
+```sudo yum install openssh-server```
 
 * Change your ```/etc/ssh/sshd_config```
 
