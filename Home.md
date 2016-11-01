@@ -12,3 +12,7 @@ Welcome to the field-daq wiki!
 - [Fluxgates](https://github.com/g2-field-team/field-daq/wiki/Fluxgates)
 
 ## Midas Operation
+- [Midas Run Configurations](https://github.com/g2-field-team/field-daq/wiki/Midas-run-configurations)
+- [Midas ODB Operations]
+- [Midas SQL Data Base Operations]
+- [Midas Custom Page Setup]
