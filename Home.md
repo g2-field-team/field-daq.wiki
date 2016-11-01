@@ -4,10 +4,11 @@ Welcome to the field-daq wiki!
 - [Examples](https://github.com/g2-field-team/field-daq/wiki/Examples)
 - [Detailed Guides](https://github.com/g2-field-team/field-daq/wiki/Detailed-Guides)
 
-## Front-Ends
-- [3He Probe](https://github.com/g2-field-team/field-daq/wiki/3He-Probe)
-- [Fixed Probes](https://github.com/g2-field-team/field-daq/wiki/Fixed-Probes)
-- [Fluxgates](https://github.com/g2-field-team/field-daq/wiki/Fluxgates)
+## Specifications
+- [Field DAQ](https://github.com/g2-field-team/field-daq/wiki/Specifications#field-daq)
+- [3He Probe](https://github.com/g2-field-team/field-daq/wiki/Specifications#3he-probe)
+- [Fixed Probes](https://github.com/g2-field-team/field-daq/wiki/Specifications#fixed-probes)
+- [Fluxgates](https://github.com/g2-field-team/field-daq/wiki/Specifications#fluxgates)
 
 ## Midas Operation
 - [Midas Run Configurations](https://github.com/g2-field-team/field-daq/wiki/Midas-run-and-interface-configurations)
