@@ -1,8 +1,6 @@
-# Detailed Guide
 - [Install VirtualBox](#virtualbox)
 - [Install CernVM-FS](#cernvm-fs)
 - [Setup UPS](#ups)
-- [
 
 # VirtualBox
 1: Download and install VirtualBox 5.1.4 on your computer
