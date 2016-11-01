@@ -9,4 +9,5 @@
 This page shows the status of the programs related to midas, like mhttpd, mlogger, front-ends and other clients. It is good to keep the tabs of front-ends and start/stop them conveniently there. To keep the a tab persistent after it stops, we need to edit the odb tree "/Programs/Program_Name", and set the key "/Programs/Program_Name/Required" to "y". Also add the command to start the program to the key "/Programs/Program_Name/Start command". When we click the "Start" button on the Program page for that program, this "Start command" will be executed. 
 
 Tip: It is better to add the bin directory of front-ends to environment variable PATH.
+
 Warning: If the odb key "/Experiment/Prevent start on required program" is set to "y", then runs won't start until all programs with "/Programs/Program_Name/Required" set to "y" are ON.
