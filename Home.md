@@ -1,6 +1,5 @@
 Welcome to the field-daq wiki!
 ## Getting Started
-- [Use UPS to setup dependencies](https://github.com/g2-field-team/field-daq/wiki/Use-UPS-to-setup-dependencies)
 - [Development Setup](https://github.com/g2-field-team/field-daq/wiki/Development-Setup)
 - [Examples](https://github.com/g2-field-team/field-daq/wiki/Examples)
 - [Detailed Guides](https://github.com/g2-field-team/field-daq/wiki/Detailed-Guides)
