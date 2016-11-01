@@ -1,5 +1,4 @@
-Fully detailed installation guides
-
+Detailed installation guides for:
 * [VirtualBox](#virtualbox)
 * [CernVM-FS](#cernvm-fs)
 
