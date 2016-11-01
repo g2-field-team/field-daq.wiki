@@ -11,3 +11,5 @@ This page shows the status of the programs related to midas, like mhttpd, mlogge
 Tip: It is better to add the bin directory of front-ends to environment variable PATH.
 
 Warning: If the odb key "/Experiment/Prevent start on required program" is set to "y", then runs won't start until all programs with "/Programs/Program_Name/Required" set to "y" are ON.
+
+More info: (https://midas.triumf.ca/MidasWiki/index.php//Programs_ODB_tree)
