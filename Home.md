@@ -3,6 +3,7 @@ Welcome to the field-daq wiki!
 - [Development Setup](https://github.com/g2-field-team/field-daq/wiki/Development-Setup)
 - [Examples](https://github.com/g2-field-team/field-daq/wiki/Examples)
 - [Detailed Guides](https://github.com/g2-field-team/field-daq/wiki/Detailed-Guides)
+- [Resources](https://github.com/g2-field-team/field-daq/wiki/Resources)
 
 ## Specifications
 - [Field DAQ](https://github.com/g2-field-team/field-daq/wiki/Specifications#field-daq)
