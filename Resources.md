@@ -1,6 +1,6 @@
 - [git](#git)
 - [javascript](#javascript)
-- [C++](#C++)
+- [C/C++](#cc)
 
 # git
 ## Tutorials
@@ -36,7 +36,12 @@
 - [node](https://nodejs.org/en/docs/)
   - We don't use this yet, but it is part of the DQM codebase
 
-# C++
+# C/C++
 ## Guides
 - [ROOT](https://root.cern.ch/root/htmldoc/guides/primer/ROOTPrimer.html)
 - [art](https://cdcvs.fnal.gov/redmine/projects/g-2/wiki/GettingStarted)
+
+## References
+- MIDAS 
+  - [wiki](https://midas.triumf.ca/MidasWiki/index.php/Midas_documentation)
+  - [API](http://ladd00.triumf.ca/~daqweb/doc/midas-devel/html/modules.html)
