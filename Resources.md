@@ -9,8 +9,6 @@
 - [official guide](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control)
   - more in depth, but quite good
 - [cheat sheet](https://services.github.com/kit/downloads/github-git-cheat-sheet.pdf)
-
-## Addendums
 - [git flow](http://nvie.com/posts/a-successful-git-branching-model/)
   - git workflow model which we loosely follow
 
