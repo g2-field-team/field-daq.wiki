@@ -6,4 +6,8 @@
 
 ##Test magnet platform
 * Make sure the mhttpd and mlogger are running
-* Open a new terminal, go to directory `~/Applications/g2-field/common/src/frontends/bin` and run `galil-platform`.
+* Open the status page in Firefox: https://localhost:8443
+* Open a new terminal, go to directory `~/Applications/g2-field/common/src/frontends/bin` and run `gail-platform`.
+* Click the "Absolute Probe Control" button and enter the control page
+* Use the "Manual Motor Control" panel to control the positions of each axis. 
+**
