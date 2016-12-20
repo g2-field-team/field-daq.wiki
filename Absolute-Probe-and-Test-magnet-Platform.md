@@ -6,4 +6,4 @@
 
 ##Test magnet platform
 * Make sure the mhttpd and mlogger are running
-* Open a new terminal, go to directory '~/Applications/g2-field/common/src/frontends/bin' and run 'galil-platform'.
+* Open a new terminal, go to directory '''~/Applications/g2-field/common/src/frontends/bin''' and run '''galil-platform'''.
