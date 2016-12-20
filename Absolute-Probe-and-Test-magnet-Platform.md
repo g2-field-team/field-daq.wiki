@@ -22,7 +22,7 @@
 * ssh to the gm2cal machine from the back-end, go to directory `~/Applications/g2-field/common/src/frontends/bin`and run `abs-probe`. Check if the "Absolute Probe" shows up in the equipment list at the back-end
 * Use the "Absolute Probe Control" page to enter all the abs-probe related settings, click the "Load to Odb" button after entering all necessary fields
 * Use the odb sub-tree "/Equipment/AbsoluteProbe/Settings" to set up the run for different purposes.
---"NMRProbe Program Dir" should points to the directory where the "input" directory and "data" directory (or there symbolic links) reside.
--- If measuring the field at the same place during a run, set "Scanning Mode" to "n". If scanning the field at an array of positions, set "Scanning Mode" to "y"
--- If "Simulation switch" is "n", the NMR-DAQ will execute. If "Simulation switch" is "y", the NMR-DAQ will not execute, and Midas only looks for the current "summary.dat" in David Flay's data directory, read the data files according to "summary.dat" and send the data read to the midas data stream.
--- The measurements will stop after executing the NMR-DAQ (or read the "summary.dat" file) "Flay Run Number Limit" times. Midas will still be in the "running" mode, so the user has to stop the run manually after all measurements are done.
+*"NMRProbe Program Dir" should points to the directory where the "input" directory and "data" directory (or there symbolic links) reside.
+* If measuring the field at the same place during a run, set "Scanning Mode" to "n". If scanning the field at an array of positions, set "Scanning Mode" to "y"
+* If "Simulation switch" is "n", the NMR-DAQ will execute. If "Simulation switch" is "y", the NMR-DAQ will not execute, and Midas only looks for the current "summary.dat" in David Flay's data directory, read the data files according to "summary.dat" and send the data read to the midas data stream.
+* The measurements will stop after executing the NMR-DAQ (or read the "summary.dat" file) "Flay Run Number Limit" times. Midas will still be in the "running" mode, so the user has to stop the run manually after all measurements are done.
