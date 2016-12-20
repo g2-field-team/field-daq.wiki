@@ -17,3 +17,6 @@ Welcome to the field-daq wiki!
 - [Midas ODB Operations]
 - [Midas SQL Data Base Operations]
 - [Midas Custom Page Setup]
+
+## Frontend Manuals
+- [Absolute Probe and Test-magnet Platform]
