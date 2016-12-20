@@ -10,4 +10,6 @@
 * Open a new terminal, go to directory `~/Applications/g2-field/common/src/frontends/bin` and run `gail-platform`.
 * Click the "Absolute Probe Control" button and enter the control page
 * Use the "Manual Motor Control" panel to control the positions of each axis. 
-**
+* If using "Abs Pos.", enter the **destination coordinate** and click the "Run" button in that row.
+* To use the current position as the origin, click the "Define Origin" button.
+* If using "Rel Pos.", enter the **distance to travel** in each direction and click the "Run" button in that row.
