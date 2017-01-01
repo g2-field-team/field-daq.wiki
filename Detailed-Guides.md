@@ -156,7 +156,7 @@ Make sure your cvmfs installation and mounting is good. Check if `/cvmfs/gm2.ope
 ### Initialize UPS for gm2
 Source script everytime you open a new terminal window
 
-`. /cvmfs/gm2.opensciencegrid.org/prod/g-2/setup`
+`. /cvmfs/gm2.opensciencegrid.org/prod7/g-2/setup`
 
 ### Syntax of using `setup`
 
@@ -166,25 +166,30 @@ version format: `vxx_xx_xx`
 
 qualifier example: `e7:prof` , `e8:debug`
 
-### Use ups to setup environment for running gm2 (v6)
+### Use ups to setup environment for running gm2 (v7)
 
-`setup gm2 v6_04_00 -q prof`
+`setup gm2 v7_02_00 -q prof`
 
-### Use ups to setup environment for root (v5.34.25)
+### Use ups to setup environment for root (v6.06.04b)
 
-`setup root v5_34_25 -q e7:prof`
+`setup root v6_06_04b -q e10:prof`
 
-### Use UPS to setup environment for boost libary (v1.57.0)
+### Use UPS to setup environment for boost libary (v1.61.0)
 
-`setup boost v1_57_0 -q e7:prof`
+`setup boost v1_61_0 -q e10:prof`
+
+### Use UPS to setup environment for zmq libary (v4.1.5)
+
+`setup zmq v4_1_5 -q e10:prof`
 
 ### Modify .bashrc 
 
 Make sure the cvmfs is AUTOMOUNTED. To make the steps above done each time you open a new terminal, add the following lines to ~/.bashrc  
 
-    . /cvmfs/gm2.opensciencegrid.org/prod/g-2/setup
-    setup gm2 v6_04_00 -q prof
-    setup root v5_34_25 -q e7:prof
-    setup boost v1_57_0 -q e7:prof
+    . /cvmfs/gm2.opensciencegrid.org/prod7/g-2/setup
+    setup gm2 v7_02_00 -q prof
+    setup root v6_06_04b -q e10:prof
+    setup boost v1_61_0 -q e10:prof
+    setup zmp v4_1_5 -q e10:prof
 
 WARNING: When you first open a terminal window after booting the system (or re-running automount) this will make your initialization of a new terminal window significantly slower! The second time will be much faster. Therefore, you may consider putting these lines in a separate shell script and source it every time you need it.
