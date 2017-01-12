@@ -20,3 +20,4 @@ Welcome to the field-daq wiki!
 
 ## Frontend Manuals
 - [Absolute Probe and Test-magnet Platform]
+- [Fixed Probes](https://github.com/g2-field-team/field-daq/wiki/Fixed-Probe-Manual)
