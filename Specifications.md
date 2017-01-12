@@ -2,6 +2,7 @@
 - [3He Probe](#3he-probe)
 - [Fixed Probes](#fixed-probes)
 - [Fluxgates](#fluxgates)
+- [Alarms](#alarms)
 
 # Field DAQ
 
@@ -168,3 +169,39 @@ The fluxgate front end reads out three channels each from four semi-mobile fluxg
 
 * NIDAQmx Base 15.0 --- installs to /usr/local/natinst/nidaqmxbase
 * will need to modify Makefile to reference this location for header files
+
+
+# Alarms
+
+## Warning
+
+These are not necessary problems, but should be noted.  The messages should reach the current operator, and maybe the operator should adjust a variable somewhere.  The data pipeline is not affected.
+
+**Requirements**
+- display on diagnostic screens
+- message should indicate whether action or vigil is suggested
+- maybe reference errors or failure that could be related
+
+## Error
+
+An error interferes with data taking and requires software action to fix.  It may be as simple as restarted a front-end or the DAQ or updating connection configurations.
+
+**Requirements**
+- display on diagnostic screens
+- message should indicate possible required actions
+- reference possible associated errors or failures
+- log the error somewhere which is read by shift operators and checked by an expert
+- possibly contact experts
+
+
+## Failure
+
+Data taking has stopped and the fix probably requires hardware action to fix.  It might be as simple as restarting the DAQ computers or VME crates, but at this point experts should be made aware and consulted if necessary.
+
+**Requirements**
+- display on diagnostic screens
+- message should indicate possible required actions
+- reference possible associated errors or failures
+- log the error somewhere which is read by shift operators and checked by an expert
+- contact experts
+
