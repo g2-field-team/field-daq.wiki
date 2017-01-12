@@ -10,6 +10,7 @@ Welcome to the field-daq wiki!
 - [3He Probe](https://github.com/g2-field-team/field-daq/wiki/Specifications#3he-probe)
 - [Fixed Probes](https://github.com/g2-field-team/field-daq/wiki/Specifications#fixed-probes)
 - [Fluxgates](https://github.com/g2-field-team/field-daq/wiki/Specifications#fluxgates)
+- [Alarms](https:://github.com/g2-field-team/field-daq/wiki/Specifications#alarms)
 
 ## Midas Operation
 - [Control Scripts](https://github.com/g2-field-team/field-daq/wiki/midas-control-scripts)
