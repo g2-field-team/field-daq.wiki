@@ -35,7 +35,7 @@ sudo ./get-fnal-krb5conf.conf
 
 # Dependency Installation
 
-The setup should be ready for installation scripts.  Make sure you have an active kerberos ticket, then sit back and grab some popcorn.  We are compiling things from source, so this will probably take a bit. 
+The setup should be ready for installation scripts.  Make sure you have an active kerberos ticket. Ideally, then sit back and grab some popcorn, but the current version still needs your attendance. PLEASE keep an eye on the terminal and type sudo passwords if needed, or select y/N. There are only a few things needs compiling from source, so it will not take that long. 
 
 REMEMBER: run kinit <fnal-user>@FNAL.GOV.
 
@@ -45,10 +45,15 @@ cd ~/Applications/field-daq/common/scripts
 ```
 
 The main script executes all installation scripts in the install.d subdirectory.  These perform the following:
-- Added external yum repos
-- Install yum dependencies
-- Download and install ROOT from source
-- Download and install MIDAS/ROME
+- 00:Added external yum repos
+- 10:Install yum dependencies
+- 20:Configure cvmfs and usp. gm2, root, boost, zmq, and also gcc, git implicitly are going to be handled by ups.
+- 25:Update .bashrc
+- 40:Install galil (trolley motion control)
+- 45:Install Midas/MSCB/ROME
+- 50:Install fid library
+- 60:
+
 
 A few notes, for those that need to add similar scripts.  I've prefaced the scripts with two digits, 00-99, where #0 are executed with sudo and #5 are not.  The scripts are executed in number order and multiple scripts can have the same number as long as the don't depend on each other somehow.  The scripts that need sudo are the ones installing things system wide into /usr/local.  I've gone with the convention of downloading git repos to /usr/local/opt which isn't quite the intended purpose, but it works for now.  
 
