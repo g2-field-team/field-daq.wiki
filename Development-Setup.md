@@ -19,7 +19,7 @@ git checkout develop
 
 In the field-daq repository, installation scripts are written for the core components needed to install ROOT/MIDAS/ROME and compile the example front-end.  Make sure you clone the repo first, and then you'll need to add yourself to the sudoers list.
 
-Follow instructions on the virtual machine setup guide, item 11.
+Follow instructions on the [virtual machine setup guide](https://github.com/g2-field-team/field-daq/wiki/Detailed-Guides:-virtual-machine,-cvmfs-and-ups), item 11.
 
 OR
 
