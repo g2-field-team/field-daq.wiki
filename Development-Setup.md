@@ -35,7 +35,9 @@ sudo ./get-fnal-krb5conf.conf
 
 # Dependency Installation
 
-The setup should be ready for installation scripts.  Make sure you have an active kerberos ticket, then sit back and grab some popcorn.  We are compiling things from source, so this will probably take a bit.
+The setup should be ready for installation scripts.  Make sure you have an active kerberos ticket, then sit back and grab some popcorn.  We are compiling things from source, so this will probably take a bit. 
+
+REMEMBER: run kinit <fnal-user>@FNAL.GOV.
 
 ```bash
 cd ~/Applications/field-daq/common/scripts
