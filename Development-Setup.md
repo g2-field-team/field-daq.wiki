@@ -1,5 +1,7 @@
 # Development Environment
-I recommend using SLF6 as your development environment.  That way you can be sure everything will run fine on the final DAQ machines. You can set this up as a virtual machine ([Virtual Box](https://www.virtualbox.org/wiki/Downloads) + [SLF6.iso](https://fermilinux.fnal.gov/)).  Let me know if you have any issues and I can try to help.  One caveat, I had trouble getting the guest additions to work with this distro, [this page](http://www.jianshu.com/p/863bea519106) was very helpful in resolving these issues.
+I recommend using SLF6 as your development environment.  That way you can be sure everything will run fine on the final DAQ machines. You can set this up as a virtual machine ([Virtual Box](https://www.virtualbox.org/wiki/Downloads) + [SLF6.iso](https://fermilinux.fnal.gov/)). Follow [this wiki page](https://github.com/g2-field-team/field-daq/wiki/Detailed-Guides:-virtual-machine,-cvmfs-and-ups) for setting up SLF6.8 on a virtual machine.
+
+Let me know if you have any issues and I can try to help.  
 
 # Clone the field-daq repository
 Just a few commands gets you there.
