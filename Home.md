@@ -2,6 +2,7 @@ Welcome to the field-daq wiki!
 ## Getting Started
 - [Development Setup](https://github.com/g2-field-team/field-daq/wiki/Development-Setup)
 - [Detailed guides: virtual machine, cvmfs and ups](https://github.com/g2-field-team/field-daq/wiki/Detailed-Guides:-virtual-machine,-cvmfs-and-ups)
+- [Building Midas front-ends and initialize g2-field experiment](https://github.com/g2-field-team/field-daq/wiki/Building-Midas-front-ends-and-initialize-experiment-g2field)
 - [Resources](https://github.com/g2-field-team/field-daq/wiki/Resources)
 - [Examples](https://github.com/g2-field-team/field-daq/wiki/Examples)
 
