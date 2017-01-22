@@ -38,5 +38,5 @@ cd /Applications/field-daq/scripts
 ./init-expt.sh
 ```
 ### Start mhttpd
-From any directory, 
+From any directory, run
 ```mhttpd --http 8080```
