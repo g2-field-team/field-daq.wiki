@@ -46,17 +46,17 @@ cd ~/Applications/field-daq/common/scripts
 
 The main script executes all installation scripts in the install.d subdirectory.  These perform the following:
 - 00:Added external yum repos
-- 10:Install yum dependencies
+- 10:Install yum dependencies, and configure python environment
 - 20:Configure cvmfs and usp. gm2, root, boost, zmq, and also gcc, git implicitly are going to be handled by ups.
 - 25:Update .bashrc
 - 40:Install galil (trolley motion control)
 - 45:Install Midas/MSCB/ROME
 - 50:Install fid library
-- 60:
+- 60:Install mbg tools
 
 
-A few notes, for those that need to add similar scripts.  I've prefaced the scripts with two digits, 00-99, where #0 are executed with sudo and #5 are not.  The scripts are executed in number order and multiple scripts can have the same number as long as the don't depend on each other somehow.  The scripts that need sudo are the ones installing things system wide into /usr/local.  I've gone with the convention of downloading git repos to /usr/local/opt which isn't quite the intended purpose, but it works for now.  
+A few notes, for those that need to add similar scripts.  I've prefaced the scripts with two digits, 00-99, where #0 are executed with sudo and #5 are not.  The scripts are executed in number order and multiple scripts can have the same number as long as the don't depend on each other somehow.  The scripts that need sudo are the ones installing things system wide into /usr/local. I've gone with the convention of downloading git repos to ~/Packages so you don't need to be root user to compile them. We used to download to /usr/local/opt, but at Fermilab our DAQ machines does not allow us to use sudo -E to preserve environment. For now let's stick with ~/Packages. 
 
-In the future much of this might be taken care of with cvmfs/ups, but the computing team are in a possible transition period where they may go from ups to spack or some other package manager, so I think until the dust settles on that decision we should work without dependence on that.
+In the future much of this might be taken care of with spack, but the computing team are in a possible transition period where they may go from ups to spack or some other package manager, so I think until the dust settles on that decision we should work without dependence on that.
 
-If you have any questions about adding/writing dependency install scripts email me, mwsmith2@uw.edu.
+If you have any questions about adding/writing dependency install scripts email us, mwsmith2@uw.edu and rhong@anl.gov.
