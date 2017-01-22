@@ -2,9 +2,10 @@ Before doing anything on this page, make sure the field-daq repository is on `de
 
 ## Building Midas front-ends
 ### Install field-core
-```cd ~/Applications/field-daq/common/submodules/field-core
-   git checkout develop
-   sudo make install
+```
+cd ~/Applications/field-daq/common/submodules/field-core
+git checkout develop
+sudo make install
 ```
 
 ### Build and install vme interface
