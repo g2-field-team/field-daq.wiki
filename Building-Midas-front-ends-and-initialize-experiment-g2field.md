@@ -39,4 +39,7 @@ cd /Applications/field-daq/scripts
 ```
 ### Start mhttpd
 From any directory, run
-```mhttpd --http 8080```
+```
+mhttpd --http 8080
+```
+Then open a browser and type ```http://localhost:8080``` to the address bar. The Midas status page will show up.
