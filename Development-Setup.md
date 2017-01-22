@@ -54,6 +54,14 @@ The main script executes all installation scripts in the install.d subdirectory.
 - 50:Install fid library
 - 60:Install mbg tools
 
+After install.sh finishes, you still need to do one thing manually: configure cvmfs auto mount. 
+```
+sudo vim /etc/auto.master
+```
+Add one line ```/cvmfs /etc/auto.cvmfs``` before ```+auto.master```. Then run
+```
+sudo service autofs restart
+```
 
 A few notes, for those that need to add similar scripts.  I've prefaced the scripts with two digits, 00-99, where #0 are executed with sudo and #5 are not.  The scripts are executed in number order and multiple scripts can have the same number as long as the don't depend on each other somehow.  The scripts that need sudo are the ones installing things system wide into /usr/local. I've gone with the convention of downloading git repos to ~/Packages so you don't need to be root user to compile them. We used to download to /usr/local/opt, but at Fermilab our DAQ machines does not allow us to use sudo -E to preserve environment. For now let's stick with ~/Packages. 
 
