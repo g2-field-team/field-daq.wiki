@@ -4,7 +4,8 @@ Before doing anything on this page, make sure the field-daq repository is on `de
 ### Install field-core
 ```cd ~/Applications/field-daq/common/submodules/field-core
    git checkout develop
-   sudo make install```
+   sudo make install
+```
 
 ### Build and install vme interface
 ```cd /Applications/field-daq/common/submodules/field-hardware-lib
