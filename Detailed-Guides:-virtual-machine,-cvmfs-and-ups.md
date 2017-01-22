@@ -3,19 +3,19 @@
 - [Setup UPS](#ups)
 
 # VirtualBox
-1: Download and install VirtualBox 5.1.4 on your computer
+1: Download and install VirtualBox (newest version) on your computer
 <https://www.virtualbox.org/wiki/Downloads>
 Choose the install package for your host system (Not VM!!), and follow the guide to install
 
-2: Download SL6.7-Fermi  (64bit desktop) from
-<http://linux1.fnal.gov/download/slf6.7/>
-Choose “install.DVD.x86_64/”, and the .iso disk image will be downloaded. Wait until the .iso file is downloaded. It may take a while since it is big.
+2: Download SL6.8-Fermi  (64bit desktop) from
+<http://linux1.fnal.gov/download/slf6rolling/install.x86_64/>
+Choose “SLF-68-x86_64-2016-08-17-DVD-DL.iso”, and the .iso disk image will be downloaded. Wait until the .iso file is downloaded. It may take a while since it is big.
 
 ## Create new virtual machine
 
 3: Open VirtualBox (VB), click “New” to create a new virtual machine. Choose any name you want, Type should be “Linux”, Version should be “Red Hat (64-bit)”. (My example is based on Mac OS. Windows users may see a different menu layout, but the key settings are the same.)
 
-4: For the next few steps, VB will ask you how much memory (at least 3GB) and disk space you want to allocate to your VM. Choose appropriate ones according to your own computer. For the “Hard disk”, choose “create a virtual hard disk now”, and choose “VDI” as the hard disk file type. For “Storage on physical hard disk”, choose “Dynamically allocated”. I suggest you choose at least 15GB for the VM.
+4: For the next few steps, VB will ask you how much memory (I suggest at least 4GB) and disk space you want to allocate to your VM. Choose appropriate ones according to your own computer. For the “Hard disk”, choose “create a virtual hard disk now”, and choose “VDI” as the hard disk file type. For “Storage on physical hard disk”, choose “Dynamically allocated”. I suggest you choose at least 30GB for the VM.
 
 5:After configuring the virtual machine, your newly created virtual machine will show up in the left list in VB. Click on the VM you created, and click “Start”. Then the virtual machine will boot. Because you haven’t installed the real operating system yet, it will ask you to choose the start-up disk (install media). Choose the SL6 image you downloaded, and then “start”. 
 
@@ -37,15 +37,10 @@ After all the selections, wait until the installation is done, and “reboot”
 
 8: If you didn’t change any network settings in VB for your virtual machine, it should use NAT as the adapter type. In Scientific Linux, network is by default OFF. You need to click the network icon in the upper panel, and select “System eth0”. Then the VM  is connected to the internet if your host system is connected to internet through either LAN and Wifi. To make it auto connect, right click the network icon, edit connection, choose “system eth0”, edit, check the “connect automatically” box.
 
-9: DO NOT UPDATE YOUR SYSTEM
+9: Run system update to sync with the newest features
 
-Running software update will upgrade your system to Fermi SL6.8, and this will make the openssl-devel, which mysql-devel depends on, "non-installable". You are free to run the system software update after mysql-devel is installed (after you set up the development environment for the first time). If you REALLY want to update some of the packages at this moment, remember to uncheck the following two packages when they are available. I suggest (not require) you uncheck them even after mysql-devel is installed.
-
-     Scientific Linux Fermi release files (slf-release-6.8-2)
-     Release Notes for Scientific Linux Fermi 6.8 
-
-10: (Optional) install the virtual box guest additions (an iso file)
-<http://download.virtualbox.org/virtualbox/5.1.4/>
+10: (Optional but very suggested) install the virtual box guest additions (an iso file). Find the link in the following URL.
+<http://download.virtualbox.org/virtualbox/5.1.14/>
 It will allow you to use mouse integration, share folder to your host, and etc. Just download the iso file, mount it to your system. A dialog window will pop up asking you whether to install automatically. Choose yes and proceed. You can also decline the auto install, and then go to the folder to run the run file.
 
 After installing the guest additions, you can also activate options in the Virtual Box like bidirectional copy/paste, shared folder, etc. Find these options in "Settings" for your VM.
