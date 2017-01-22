@@ -185,6 +185,6 @@ Make sure the cvmfs is AUTOMOUNTED. To make the steps above done each time you o
     setup gm2 v7_02_00 -q prof
     setup root v6_06_04b -q e10:prof
     setup boost v1_61_0 -q e10:prof
-    setup zmp v4_1_5 -q e10:prof
+    setup zmq v4_1_5 -q e10:prof
 
 WARNING: When you first open a terminal window after booting the system (or re-running automount) this will make your initialization of a new terminal window significantly slower! The second time will be much faster. Therefore, you may consider putting these lines in a separate shell script and source it every time you need it.
