@@ -39,4 +39,4 @@ cd /Applications/field-daq/scripts
 ```
 ### Start mhttpd
 From any directory, 
-`mhttpd --http 8080`
+```mhttpd --http 8080```
