@@ -54,7 +54,7 @@ After installing the guest additions, you can also activate options in the Virtu
 
      ```vim /etc/sudoers```
 
-* Uncomment line 105. After this, it will look like
+* Uncomment line 98 (Might be other number in other versions of linux. Try to find the following pattern.). After this, it will look like
 
      ```%wheel	ALL=(ALL)		ALL```
 
