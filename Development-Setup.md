@@ -41,18 +41,19 @@ REMEMBER: run kinit <fnal-user>@FNAL.GOV.
 
 ```bash
 cd ~/Applications/field-daq/common/scripts
-./install.sh
+. install.sh
 ```
 
 The main script executes all installation scripts in the install.d subdirectory.  These perform the following:
 - 00:Added external yum repos
-- 10:Install yum dependencies, and configure python environment
-- 20:Configure cvmfs and usp. gm2, root, boost, zmq, and also gcc, git implicitly are going to be handled by ups.
-- 25:Update .bashrc
-- 40:Install galil (trolley motion control)
+- 10:Install yum dependencies
+- 20:configure python environment
+- 30:Configure cvmfs and usp. gm2, root, boost, zmq, and also gcc, git implicitly are going to be handled by ups.
+- 35:Update .bashrc
+- 41:Install galil (trolley motion control)
+- 42:Install fid library
+- 43:Install mbg tools
 - 45:Install Midas/MSCB/ROME
-- 50:Install fid library
-- 60:Install mbg tools
 
 After install.sh finishes, you still need to do one thing manually: configure cvmfs auto mount. 
 ```
