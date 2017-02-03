@@ -14,10 +14,10 @@ cp ~/Applications/field-daq/common/src/art/gm2Dev.sh ~/
 There are 7 repositories to clone using ```mrb g``` command. Navigate to the MRB source directory first.
 ```
 cd $MRB_SOURCE
-mrb g -b tier0v7-field gm2dataproducts
-mrb g -b tier0v7-field gm2unpackers
-mrb g -b tier0v7-field gm2dqm
-mrb g -b tier0v7-field gm2midastoart
+mrb g -b feature/tier0v7-field gm2dataproducts
+mrb g -b feature/tier0v7-field gm2unpackers
+mrb g -b feature/tier0v7-field gm2dqm
+mrb g -b feature/tier0v7-field gm2midastoart
 mrb g -b develop gm2util
 mrb g -b develop gm2geom
 mrb g -b develop gm2field
