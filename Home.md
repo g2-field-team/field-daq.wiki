@@ -6,6 +6,7 @@ Welcome to the field-daq wiki!
 - [Analysis development environment setup] (https://github.com/g2-field-team/field-daq/wiki/Analysis-development-environment-setup)
 - [Resources](https://github.com/g2-field-team/field-daq/wiki/Resources)
 - [Examples](https://github.com/g2-field-team/field-daq/wiki/Examples)
+- [Remote Access](https://github.com/g2-field-team/field-daq/wiki/Remote-Access)
 
 ## Specifications
 - [Field DAQ](https://github.com/g2-field-team/field-daq/wiki/Specifications#field-daq)
