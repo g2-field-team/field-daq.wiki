@@ -8,6 +8,7 @@ You must have a kerberos account to get access.  The method we use is to jump in
 - `g2field-fe1.fnal.gov` - the front-end machine for trolley, fluxgates, and surface coils
 - `g2field-fe2.fnal.gov` - the front-end machine for fixed probes
 - `g2field-server.fnal.gov` - a machine for local data access and nearline analysis
+- `192.168.31.106` - CENPA machine used for initial probe data taking
 
 ## Example ssh config
 If you want simplified ssh setup, add these lines to your `~/.ssh/config` file.
@@ -35,6 +36,11 @@ Host field-fe1
 Host field-fe2
 	HostName g2field-fe2.fnal.gov
 	User newg2
+	ProxyCommand ssh g2gate -W %h:%p
+
+Host field-cenpa
+	HostName 192.168.31.106
+	User cenpa
 	ProxyCommand ssh g2gate -W %h:%p
 
 ```
