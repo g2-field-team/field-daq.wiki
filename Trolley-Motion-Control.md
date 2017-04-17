@@ -3,5 +3,7 @@
 ### Start Hardware
 The Galil Controller is at the bottom of the Surface Coil Rack. There is only 1 switch on the front panel. Flip (pull out and flip) the switch to the "ON" position, and the Green Power LED should be ON. The two Red Error LEDs will be ON for ~1 second, and then automatically turn OFF. This is the normal behavior. 
 ### Start frontend
+The Galil system will forget the previous positions of the motors, so before connecting to the Galil system, go to the "Trolley Contol" Page (A button from the "Status" page) and record the Positions for the fishing line and the signal cable. Put those values to the corresponding "Define Position" fields. (Do not click the "Define Positions" button yet!) 
 
+Then navigate to the "Programs" page from the "Status" page, click the "Start Galil Motion Control" button. The status bar of this frontend will turn into Green shortly. It takes more time for the frontend to fully initialize, so navigate to the "Trolley Control" page, and wait until the "Tensions" start to update. (The tension values will fluctuate due to noise.) At this moment, the "Positions" of the motors should also be updated to values close to 0. Click the "Define Positions" button, and the "Positions" for both the fishing line and the signal cable will update to the value you put in.
 ### DAQ operations
