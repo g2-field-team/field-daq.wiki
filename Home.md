@@ -3,7 +3,7 @@ Welcome to the field-daq wiki!
 - [Development Setup](https://github.com/g2-field-team/field-daq/wiki/Development-Setup)
 - [Detailed guides: virtual machine, cvmfs and ups](https://github.com/g2-field-team/field-daq/wiki/Detailed-Guides:-virtual-machine,-cvmfs-and-ups)
 - [Building Midas front-ends and initialize g2-field experiment](https://github.com/g2-field-team/field-daq/wiki/Building-Midas-front-ends-and-initialize-experiment-g2field)
-- [Analysis development environment setup] (https://github.com/g2-field-team/field-daq/wiki/Analysis-development-environment-setup)
+- [Analysis development environment setup](https://github.com/g2-field-team/field-daq/wiki/Analysis-development-environment-setup)
 - [Resources](https://github.com/g2-field-team/field-daq/wiki/Resources)
 - [Examples](https://github.com/g2-field-team/field-daq/wiki/Examples)
 - [Remote Access](https://github.com/g2-field-team/field-daq/wiki/Remote-Access)
