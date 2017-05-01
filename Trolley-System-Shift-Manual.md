@@ -13,8 +13,12 @@ As soon as the run is started, systems will start to take data, but the trolley 
 
 When the trolley motion starts, check the "Motor Monitor" Form and see if the positions are changing and the velocities are around 100. 
 
+## Monitoring the DQM Pages
+* Coming soon....
+
 ## Stop a trolley run
 
 * After the motion is completed, click the "Trolley OFF" button to turn off the Trolley Motors.
 * Stop the run.
 * Set the ODB key "/Equipment/TrolleyInterface/Settings/Run Config/Mode" to "Idle"
+
