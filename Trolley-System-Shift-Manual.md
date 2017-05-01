@@ -1,5 +1,5 @@
-##Check front-end status
+## Check front-end status
 
-##Start a trolley run
+## Start a trolley run
 
-##Stop a trolley run
+## Stop a trolley run
