@@ -8,7 +8,8 @@
 # Software
 ## Dependencies
 ### NI DAQmx Base 15.0
-<http://www.ni.com/download/ni-daqmx-base-15.0/5644/en/>
+<http://www.ni.com/download/ni-daqmx-base-15.0/5644/en/>  
+
 Installation:  
 Run the following set of commands to download and install DAQmx Base 15.0. Note: You will have to scroll and accept two license agreements.  
 
