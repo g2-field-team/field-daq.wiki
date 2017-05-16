@@ -59,6 +59,21 @@ The Fixed Probe System includes 378 pNMR Probes, 20 UW Multiplexers, 20 pNMR Pul
   - second left column - trigger in
   - right column - corresponding output
 ### Configuration
+```
+{
+  "base_address" : "0x20000000",
+  "enable_ext_trg" : true,
+  "enable_int_trg" : true,
+  "invert_ext_trg" : false,
+  "enable_ext_clk" : false,
+  "oscillator_hs" : 5,
+  "oscillator_n1" : 80,
+  "io_tap_delay" : 4128,
+  "set_voltage_offset" : true,
+  "dac_voltage_offset" : 32768,
+  "pretrigger_samples" : 6143
+}
+```
 
 ## SIS 3302
 ### Attributes
@@ -72,18 +87,35 @@ The Fixed Probe System includes 378 pNMR Probes, 20 UW Multiplexers, 20 pNMR Pul
   - first left column - clock in
   - second left column - trigger in
   - right column - corresponding output
-
 ### Configuration
+```
+{
+  "base_address" : "0x60000000",
+  "user_led_on" : true,
+  "invert_ext_lemo" : false,
+  "enable_int_stop" : true,
+  "enable_ext_lemo" : true,
+  "enable_ext_clk" : false,
+  "int_clk_setting_MHz" : 10,
+  "start_delay" : 0,
+  "stop_delay" : 0,
+  "enable_event_length_stop" : true,
+  "pretrigger_samples" : 2047
+}
+```
 
 ## VME Crate
 - device path
   - sis1100 kernel module must be installed
   - /dev/sis1100_00remote
 - addresses
-  - 0x20000000 - SIS3316 (SN165)
-  - 0x70000000 - SIS3316
+  - 0x20000000 - SIS3316 (SN-165)
+  - 0x70000000 - SIS3316 
   - 0x60000000 - SIS3302
   - 0x00000000 - A9660
+
+## Debugging Tools
+- TODO
 
 # Fixed Probe Front-End
 
@@ -103,7 +135,7 @@ This works for the absolute calibration fixed probes as well.  Just replace `fix
       - note that this may fail if the MIDAS_SERVER_HOST environment variable is not set
       - in that case use `fixed-probes -e g2-field -h g2field-be`
 
-#### Procedure
+#### Hardware Sequence
 - All multiplexers configured by Acromag DIO
 - TTL triggers produced by Acromag DIO
   - trigger pi/2 pulse in pulser modules
@@ -127,13 +159,13 @@ This works for the absolute calibration fixed probes as well.  Just replace `fix
 
 All the configuration is contained within the ODB.
 
-### Key: `Equipment/Fixed Probes/Common`
+### `Key: /Equipment/Fixed Probes/Common`
 - standard MIDAS front-end configuration
 - shouldn't need to change
 - see [here](https://midas.triumf.ca/MidasWiki/index.php//Equipment_ODB_tree#Common_subtree) for more information
 
-### Key: `Equipment/Fixed Probes/Settings`
-An example dump of the configuration tree in JSON format is shown below.
+### `Key: /Equipment/Fixed Probes/Settings`
+An example of the configuration tree in JSON format is shown below.
 ```
 {
   "output" : {
@@ -170,6 +202,48 @@ An example dump of the configuration tree in JSON format is shown below.
   "simulation_mode" : false,
   "generate_software_triggers" : true,
   "recrunch_in_fe" : false
+}
+```
+
+Explanations for the less obvious parameters
+- output.write_full_waveform - save a copy of the 10 MHz FID in the local root file (not MIDAS for now)
+- output.full_waveform_subsampling - number of waveforms to skip between saving long form waveforms
+- min_event_time - used by nmr_sequencer as min time to wait after getting event for all WFDs to have events
+- max_event_time - similar but more important, this is the max time waited before dropping the event if all WFDs don't have data
+- mux_switch_time - enforced dead time after switching mux channels, might be able to sequence faster with proper tuning
+- analyze_fids_online - turns on analysis switch in nmr_sequencer, note that this uses full 10 MHz sampled FIDs
+- use_fast_fids_class - forces nmr_seqeuencer to only do zero crossing, probably don't want to change this
+- simulation_mode - turn off hardware communication and ship ideal FIDs
+- generate_software_triggers - hopefully remove when WFDs are fixed, forces front-end to use software triggers with poor timing stability
+- recrunch_in_fe - can turn on online analysis of decimated waveforms in front-end, probably don't want this until phase fit method works with GPU
+
+### `Key: /Settings/NMR Sequence/Fixed Probes`
+A set of directories, one for each multiplexer, and a set of active channels for each multiplexer with an array index for each one.  The array index places it into the conglomerated data product.  A small example of the format is shown below.
+```
+{
+  "mux_01": {
+    "ch_01": 0,
+    "ch_02": 1,
+    "ch_03": 2,
+    "ch_04": 3
+  },
+  "mux_02": {
+    "ch_01": 4,
+    "ch_02": 5,
+    "ch_03": 6,
+    "ch_04": 7
+  }
+}
+```
+
+### `Key: /Settings/Hardware/mux_connections`
+A list of all multiplexers and the configuration of the associated WFD. For example see `mux_01`:
+```
+{
+  "wfd_name" : "sis_3316_0",
+  "wfd_chan" : 0,
+  "dio_board_id" : "a",
+  "dio_port_num" : 0
 }
 ```
 
