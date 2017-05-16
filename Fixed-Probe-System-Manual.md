@@ -1,50 +1,179 @@
 The Fixed Probe System includes 378 pNMR Probes, 20 UW Multiplexers, 20 pNMR Pulser Modules, a SIS3316 Waveform Digitizer, a SIS3302 Waveform Digitizer, and an Acromag A9660 Carrier Board with 4 IP470a Digital IO Cards.
 
 - [Hardware](#hardware)
+  - [Multiplexer](#multiplexer)
+  - [pNMR Pulser](#pnmr-pulser)
+  - [SIS-3302](#sis-3302)
+  - [SIS-3316](#sis-3316)
+  - [VME Crate](#vme-crate)
+  - [Debugging Tools](#debugging-tools)
+ 
 - [Fixed Probe Front-End](#fixed-probe-front-end)
-  - [Config](#config)
   - [Operation](#operation)
+  - [Config](#config)
   - [Output](#output)
+  - [Debugging Tools](#debugging-tools)
+
+- [Fixed Probe DQM](#dqm)
 
 # Hardware
 
+## Multiplexer
+### Attributes
+- 24 channels
+  - 4 cables - power, db-9 dio, signal in, signal out
+  - detail
+    - configure using Acromag DIO
+    - bit mask for (31 - n) ==  channel n
+    - software classes - AcromagIp470a, MuxController, DioTrigger
+
+## pNMR Pulser
+### Attributes
+- LEMO
+  - trigger in - TTL pulse starts pi/2 pulse
+  - pulse out - pi/2 pulse sent to mux
+  - pulse in - probe signal in from mux
+  - digitizer - FID signal out to WFD
+  - Other I/O
+    - reference clock in
+      - 61.74 MHz
+      - used for pi/2 pulse and mixing down
+  - knobs
+    - pi/2 pulse - adjust length
+    - amplitude of reference signal -> pi/2 pulse amp
+  - switch
+     - internal vs external timing
+     - open to possible tuning of pi/2 pulse by FPGA sequencer
+
+## SIS 3316
+### Attributes
+- 16 channels
+  - 16 bits
+  - 10 V peak-to-peak range
+- sampling rate
+  - 10 MHz when clock ref input used
+  - adjustable internal oscillator
+  - 12.307 MHz when oscillator params (hs = 5, n1 =80)
+- LEMO panel
+  - first left column - clock in
+  - second left column - trigger in
+  - right column - corresponding output
+### Configuration
+
+## SIS 3302
+### Attributes
+- 8 channels
+  - 16 bits
+  - 20 V peak-to-peak
+- sampling rate
+  - several internal settings
+  - 10 MHz internal used
+- LEMO panel
+  - first left column - clock in
+  - second left column - trigger in
+  - right column - corresponding output
+
+### Configuration
+
+## VME Crate
+- device path
+  - sis1100 kernel module must be installed
+  - /dev/sis1100_00remote
+- addresses
+  - 0x20000000 - SIS3316 (SN165)
+  - 0x70000000 - SIS3316
+  - 0x60000000 - SIS3302
+  - 0x00000000 - A9660
+
 # Fixed Probe Front-End
 
-## Operations
+## Operation
 
-This works for the absolute calibration fixed probes as well.  Just replace `fixed_probes` with `abs_fixed_probes`.
+This works for the absolute calibration fixed probes as well.  Just replace `fixed-probes` with `abs-fixed-probes`.
 
-- automatic
-    - edit the EXPT_FE array varialbe in the file `common/.expt-env`
-    - then any of the scripts in `online/bin` will launch the front-end in a screen
-- manual
-    - launch from the command line with `fixed_probes -e g2-field`
+#### Launching
+- Connect with experiment on g2field-be
+  - automatic from g2field-be
+    - with `start_frontend.sh` script in `online/bin`
+    - edit the EXPT_FE array variable in the file `common/.expt-env`
+    - will launch the front-end in a screen on g2field-fe2
     - launch from the midas control webpage by going to programs and using start
+  - manual from g2field-fe2
+    - launch from the command line with `fixed-probes -e g2-field`
+      - note that this may fail if the MIDAS_SERVER_HOST environment variable is not set
+      - in that case use `fixed-probes -e g2-field -h g2field-be`
 
+#### Procedure
+- All multiplexers configured by Acromag DIO
+- TTL triggers produced by Acromag DIO
+  - trigger pi/2 pulse in pulser modules
+  - trigger WFDs
+- pulser modules
+  - TTL pulse initiates pi/2 pulse
+    - tunable knob
+  - switches line to reference frequency for ~4 us
+    - signal in pulse out line
+    - short dead time, ~10 us
+  - switches line back to raw FID signal
+    - signal pulse in line
+  - FID signal fed through amplifier
+    - amplitude tunable
+    - signal in pulse out
+- Waveform digitizers
+  - TTL trigger timed to digitize FID
+  - rate around 10 MHz (exact if reference freq used)
 
-# Config
+## Config
 
 All the configuration is contained within the ODB.
 
-## `Equipment/Fixed Probes/Settings`
+### Key: `Equipment/Fixed Probes/Common`
+- standard MIDAS front-end configuration
+- shouldn't need to change
+- see [here](https://midas.triumf.ca/MidasWiki/index.php//Equipment_ODB_tree#Common_subtree) for more information
 
-- devices - links to WFD configurations for the front-end
-- trg_seq_file - links to the defined sequence of NMR probes
-- mux_conf_file - links to the multiplexer configuration
-- fid_conf_file - links to the parameters used for online FID analysis
-- max_event_time - the timeout to get an event from all WFDs
-- mux_switch_time - the wait time after changing the DIO pins before triggering probes
-- analyze_fids_online - self-explanatory
-- use_fast_fids_class - flag to only use zero crossing online
-- logfile - names front-end logfile dumped into "Logger/Log dir"
-- event_rate_limit - maximum readout rate in Hz (shouldn't exceed 2 Hz)
+### Key: `Equipment/Fixed Probes/Settings`
+An example dump of the configuration tree in JSON format is shown below.
+```
+{
+  "output" : {
+    "write_midas" : true,
+    "write_root" : true,
+    "root_path" : "/home/newg2/Applications/field-daq/resources/root",
+    "root_file" : "fixed_probe_run_%05i.root",
+    "write_full_waveform" : false,
+    "full_waveform_subsampling" : 100
+  },
+  "config" : {
+    "mux_sequence" : "/Settings/NMR Sequence/Fixed Probes/",
+    "mux_connections" : "/Settings/Hardware/mux_connections/",
+    "fid_analysis" : "/Settings/Analysis/online_fid_params/"
+  },
+  "devices" : {
+    "sis_3302" : {
+      "sis_3302_0" : "/Settings/Hardware/sis_3302/0/"
+    },
+    "sis_3316" : {
+      "sis_3316_0" : "/Settings/Hardware/sis_3316/0"
+    },
+    "dio_triggers" : {
+      "trg_0" : "/Settings/Hardware/dio_trigger/0",
+      "trg_1" : "/Settings/Hardware/dio_trigger/1",
+      "trg_2" : "/Settings/Hardware/dio_trigger/2"
+    }
+  },
+  "min_event_time" : 50000,
+  "max_event_time" : 200000,
+  "mux_switch_time" : 15000,
+  "analyze_fids_online" : true,
+  "use_fast_fids_class" : true,
+  "simulation_mode" : false,
+  "generate_software_triggers" : true,
+  "recrunch_in_fe" : false
+}
+```
 
-## Other ODB
-
-The front-end will readout periodically.  The rate can be adjusted with the key `/Equipment/Fixed Probes/Common/Period` which is represented in milliseconds.  The only other key that might be relevant is `/Experiment/Run Parameters/write_root` which turns on/off direct ROOT file output.
-
-
-# Output
+## Output
 
 The standard output from this front-end is a MIDAS bank defined in [field-core](https://github.com/g2-field-team/field-core/blob/master/include/field_structs.hh).  If the write_root flag is true, then the front-end will also produce a local ROOT file with the data structure directly written out.  The tree can be attached with just a few lines of c code.
 
@@ -56,3 +185,5 @@ g2field::fixed_t data;
 pt->SetBranchAddress("fixed", &data.sys_clock[0]);
 pt->GetEntry(0); // Set data to the first entry.
 ```
+
+# DQM
