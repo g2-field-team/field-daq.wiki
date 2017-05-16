@@ -290,6 +290,24 @@ screen -d g2-field.fps-publisher
 
 A few more notes, only use `screen -S` if you need to create the screen.  And, you can also detach with `ctrl-a a` instead of `screen -d`.
 
+## Viewing
+The DQM pages should now be visible from g2field-fe2:3334.  There are three different monitor pages: ring display, yoke display, and probe display.  Take some time to get familiar with each of them.
+
+### Ring
+- graphic depicting probe health for all 378 fixed probes
+  - outer probe in each location is the top probe (can choose to display only top or bottom from left panel)
+- monitor flags for average freq, number of health probes, run statuses
+- plot of pNMR frequency all around the ring
+
+### Yoke 
+- separate graphics depicting probes from the top yoke and bottom yoke
+- corresponding FIDs as static images on the right
+- NMR frequencies over the yoke on the bottom
+
+### Probe
+- full FID plot
+- trend plots of frequency, health, fid duration
+
 # art
 The first step to running the art modules is setting up the art environment on g2field-fe2.  Once on the machine:
 
