@@ -115,7 +115,27 @@ The Fixed Probe System includes 378 pNMR Probes, 20 UW Multiplexers, 20 pNMR Pul
   - 0x00000000 - A9660
 
 ## Debugging Tools
-- TODO
+- most found in ~/Applications/field-utils/
+- WFD - ~/Applications/field-utils/wfd
+  - test programs that trigger and record a csv of data from WFDs
+  - loads local json files from `./config/`
+  - `./bin/sis_3302_0`
+  - `./bin/sis_3316_0`
+  - `./bin/sis_3316_1`
+- DIO - ~/Applications/field-utils/dio
+  - test programs for setting multiplexers and triggering
+  - adapt by lightly editing files in `./src`
+  - `./bin/trigger_test`
+  - `./bin/set_mux_ch`
+- VME - ~/Applications/field-utils/vme
+  - these can be useful for testing if WFDs are connecting or responding or if the crate is on at all
+  - can also use `dmesg | grep sis1100` to check if crate is on (check if last LINK status was up or down)
+  - `./bin/vme_read <hex-address>`
+  - `./bin/vme_read16 <hex-address>`
+    - needs to be used for Acromag
+- logs
+  - many (not all) log messages
+  - check `/var/log/g2field/vme-hw.log`
 
 # Fixed Probe Front-End
 
@@ -268,6 +288,19 @@ Or, the data can be attached directly from the command line for easy plots and e
 root -l '/data/g2-field/root/fixed_run_%05i.root'
 t_fxpr->Draw("trace[99]:Iteration$", "Entry$==99")
 ```
+
+## Debugging Tools
+- midas.log
+  - visible through the mhttpd status page
+  - also located in `g2field-be:~/gm2Data/`
+- other logs that might be of use
+  - `/var/log/fixed-probes.log`
+  - `/var/log/vme-hw.log`
+- raw output 
+  - attach to screen
+  - on g2field-fe2 do: `screen -r g2-field.fixed-probes`
+
+Hopefully one of these provides a useful clue when things have gone wrong.
 
 # DQM
 ## Launching
