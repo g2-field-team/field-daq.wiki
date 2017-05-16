@@ -30,6 +30,8 @@ Makefile lib is
 
     LIBS += -lnidaqmxbase
 
+Support for NI DAQmxBase is at <http://zone.ni.com/reference/en-XX/help/370471AE-01/>.
+
 ## MIDAS frontend
 ### ODB
 ### DAQ parameters
