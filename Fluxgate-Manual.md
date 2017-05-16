@@ -6,7 +6,7 @@
 # Software
 ## MIDAS frontend
 ### ODB
-### Parameters
+### DAQ parameters
 
 # DQM
 ## Errors, alarms, and alerts
