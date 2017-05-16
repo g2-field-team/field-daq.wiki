@@ -7,14 +7,13 @@ The Fixed Probe System includes 378 pNMR Probes, 20 UW Multiplexers, 20 pNMR Pul
   - [SIS-3316](#sis-3316)
   - [VME Crate](#vme-crate)
   - [Debugging Tools](#debugging-tools)
- 
-- [Fixed Probe Front-End](#fixed-probe-front-end)
+- [Front-End](#front-end)
   - [Operation](#operation)
   - [Config](#config)
   - [Output](#output)
   - [Debugging Tools](#debugging-tools)
-
-- [Fixed Probe DQM](#dqm)
+- [DQM](#dqm)
+- [art](#art)
 
 # Hardware
 
@@ -137,7 +136,7 @@ The Fixed Probe System includes 378 pNMR Probes, 20 UW Multiplexers, 20 pNMR Pul
   - many (not all) log messages
   - check `/var/log/g2field/vme-hw.log`
 
-# Fixed Probe Front-End
+# Front-End
 
 ## Operation
 
