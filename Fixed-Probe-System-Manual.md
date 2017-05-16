@@ -11,7 +11,7 @@ The Fixed Probe System includes 378 pNMR Probes, 20 UW Multiplexers, 20 pNMR Pul
   - [Operation](#operation)
   - [Config](#config)
   - [Output](#output)
-  - [Debugging Tools](#debugging-tools)
+  - [Debugging Tools](#debugging-tools-1)
 - [DQM](#dqm)
 - [art](#art)
 
