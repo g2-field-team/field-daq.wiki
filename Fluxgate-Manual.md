@@ -11,6 +11,7 @@
 <http://www.ni.com/download/ni-daqmx-base-15.0/5644/en/>
 Installation:  
 Run the following set of commands to download and install DAQmx Base 15.0. Note: You will have to scroll and accept two license agreements.  
+
     cd ~/Downloads
     wget http://ftp.ni.com/support/softlib/multifunction_daq/nidaqmxbase/15.0/linux/nidaqmxbase-15.0.0.iso
     sudo mkdir /mnt/iso
@@ -22,9 +23,13 @@ Run the following set of commands to download and install DAQmx Base 15.0. Note:
 
 Files are installed at /usr/local/natinst.  
 C header is  
+
     #include <NIDAQmxBase.h>
+
 Makefile lib is
+
     LIBS += -lnidaqmxbase
+
 ## MIDAS frontend
 ### ODB
 ### DAQ parameters
