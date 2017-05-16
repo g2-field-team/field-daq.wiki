@@ -1,10 +1,10 @@
 The Fixed Probe System includes 378 pNMR Probes, 20 UW Multiplexers, 20 pNMR Pulser Modules, a SIS3316 Waveform Digitizer, a SIS3302 Waveform Digitizer, and an Acromag A9660 Carrier Board with 4 IP470a Digital IO Cards.
 
-- [Hardware](https://github.com/g2-field-team/field-daq/wiki/Fixed-Probe-Manual#hardware)
-- [Fixed Probe Front-End](https://github.com/g2-field-team/field-daq/wiki/Fixed-Probe-Manual#fixed-probe-front-end)
-  - [Config](https://github.com/g2-field-team/field-daq/wiki/Fixed-Probe-Manual#config)
-  - [Operation](https://github.com/g2-field-team/field-daq/wiki/Fixed-Probe-Manual#operation)
-  - [Output](https://github.com/g2-field-team/field-daq/wiki/Fixed-Probe-Manual#output)
+- [Hardware](#hardware)
+- [Fixed Probe Front-End](#fixed-probe-front-end)
+  - [Config](#config)
+  - [Operation](#operation)
+  - [Output](#output)
 
 # Hardware
 
