@@ -248,7 +248,10 @@ A list of all multiplexers and the configuration of the associated WFD. For exam
 ```
 
 ## Output
+### MIDAS
+Serialized c structs are written to MIDAS Banks with the bank name "FXPR".  One should use the Fixed Probe Unpacker module to turn them into art files for art analysis modules.  More converters are planned to produce ROOT files and skimmed CSV files from the raw MIDAS data. Running the art modules will be covered later in [the art section](#art).
 
+### ROOT
 The standard output from this front-end is a MIDAS bank defined in [field-core](https://github.com/g2-field-team/field-core/blob/master/include/field_structs.hh).  If the write_root flag is true, then the front-end will also produce a local ROOT file with the data structure directly written out.  The tree can be attached with just a few lines of c code.
 
 ```c++
@@ -260,4 +263,45 @@ pt->SetBranchAddress("fixed", &data.sys_clock[0]);
 pt->GetEntry(0); // Set data to the first entry.
 ```
 
+Or, the data can be attached directly from the command line for easy plots and exploration. For example to plot the 100th FID of the 100th probe, one could do:
+```
+root -l '/data/g2-field/root/fixed_run_%05i.root'
+t_fxpr->Draw("trace[99]:Iteration$", "Entry$==99")
+```
+
 # DQM
+## Launching
+No launch scripts currently.  That will come later after merging different field DQMs.  For now, the preference is to launch the node server and dqm separately in screens.  **Note: these instructions will change.** After logging in to g2field-fe2:
+```
+cd ~/Applications/field-daq/common/src/art/
+source localProducts*/setup
+. mrb s
+
+cd srcs/gm2dqm/node
+screen -S g2-field.fps-node
+node indexFixedProbe.js
+screen -d g2-field.fps-node
+
+cd ~/Applications/field-daq/common/fcl
+screen -S g2-field.fps-publisher
+gm2 -c fps_pub_online.fcl
+screen -d g2-field.fps-publisher
+```
+
+A few more notes, only use `screen -S` if you need to create the screen.  And, you can also detach with `ctrl-a a` instead of `screen -d`.
+
+# art
+The first step to running the art modules is setting up the art environment on g2field-fe2.  Once on the machine:
+
+```
+cd ~/Applications/field-daq/common/src/art/
+source localProducts*/setup
+. mrb s
+
+# Run the unpacker with something like this
+gm2 -c fps_unpacker.fcl -s data/midas/run00112_00.mid.gz -o output/art/fps_run_00112.root
+
+# Run the simple analyzer (and move plot file) with something like this
+gm2 -c fps_analyzer.fcl -s output/art/fps_run_00112.root
+mv fps_analyzer.root output/plots/fps_freq_run_00112.root
+```
