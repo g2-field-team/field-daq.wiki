@@ -3,11 +3,11 @@
 <http://www.bartington.com/presentation/mag690-low-cost-three-axis-magnetic-field-sensor>
 ## Power supply/conditioning unit (PS/CU)
 With the power entry header on the left side, the connections on the headers (read in the standard left-right, top-bottom way) are:  
-Power entry header  
+**Power entry header:**  
 1 +12 V  
 2 -12 V  
 3 PWR GND  
-Fluxgate input header:  
+**Fluxgate input header:**  
 1 +12 V  
 2 X1 in  
 3 +12 V  
@@ -22,7 +22,7 @@ Fluxgate input header:
 12 Z2 in  
 13 SIG GND 1  
 14 SIG GND 2  
-Output header:  
+**Output header:**  
 1 Y1 DC out  
 2 Y1 AC out  
 3 Z1 DC out  
