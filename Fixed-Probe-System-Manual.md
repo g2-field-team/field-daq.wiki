@@ -1,145 +1,23 @@
 The Fixed Probe System includes 378 pNMR Probes, 20 UW Multiplexers, 20 pNMR Pulser Modules, a SIS3316 Waveform Digitizer, a SIS3302 Waveform Digitizer, and an Acromag A9660 Carrier Board with 4 IP470a Digital IO Cards.
 
+- [Front-End](#front-end)
+  - [Operation](#operation)
+  - [Config](#config)
+  - [Output](#output)
+  - [Debugging Tools](#debugging-tools)
+- [DQM](#dqm)
+- [art](#art)
 - [Hardware](#hardware)
   - [Multiplexer](#multiplexer)
   - [pNMR Pulser](#pnmr-pulser)
   - [SIS-3302](#sis-3302)
   - [SIS-3316](#sis-3316)
   - [VME Crate](#vme-crate)
-  - [Debugging Tools](#debugging-tools)
-- [Front-End](#front-end)
-  - [Operation](#operation)
-  - [Config](#config)
-  - [Output](#output)
   - [Debugging Tools](#debugging-tools-1)
-- [DQM](#dqm)
-- [art](#art)
-
-# Hardware
-
-## Multiplexer
-### Attributes
-- 24 channels
-  - 4 cables - power, db-9 dio, signal in, signal out
-  - detail
-    - configure using Acromag DIO
-    - bit mask for (31 - n) ==  channel n
-    - software classes - AcromagIp470a, MuxController, DioTrigger
-
-## pNMR Pulser
-### Attributes
-- LEMO
-  - trigger in - TTL pulse starts pi/2 pulse
-  - pulse out - pi/2 pulse sent to mux
-  - pulse in - probe signal in from mux
-  - digitizer - FID signal out to WFD
-  - Other I/O
-    - reference clock in
-      - 61.74 MHz
-      - used for pi/2 pulse and mixing down
-  - knobs
-    - pi/2 pulse - adjust length
-    - amplitude of reference signal -> pi/2 pulse amp
-  - switch
-     - internal vs external timing
-     - open to possible tuning of pi/2 pulse by FPGA sequencer
-
-## SIS 3316
-### Attributes
-- 16 channels
-  - 16 bits
-  - 10 V peak-to-peak range
-- sampling rate
-  - 10 MHz when clock ref input used
-  - adjustable internal oscillator
-  - 12.307 MHz when oscillator params (hs = 5, n1 =80)
-- LEMO panel
-  - first left column - clock in
-  - second left column - trigger in
-  - right column - corresponding output
-### Configuration
-```
-{
-  "base_address" : "0x20000000",
-  "enable_ext_trg" : true,
-  "enable_int_trg" : true,
-  "invert_ext_trg" : false,
-  "enable_ext_clk" : false,
-  "oscillator_hs" : 5,
-  "oscillator_n1" : 80,
-  "io_tap_delay" : 4128,
-  "set_voltage_offset" : true,
-  "dac_voltage_offset" : 32768,
-  "pretrigger_samples" : 6143
-}
-```
-
-## SIS 3302
-### Attributes
-- 8 channels
-  - 16 bits
-  - 20 V peak-to-peak
-- sampling rate
-  - several internal settings
-  - 10 MHz internal used
-- LEMO panel
-  - first left column - clock in
-  - second left column - trigger in
-  - right column - corresponding output
-### Configuration
-```
-{
-  "base_address" : "0x60000000",
-  "user_led_on" : true,
-  "invert_ext_lemo" : false,
-  "enable_int_stop" : true,
-  "enable_ext_lemo" : true,
-  "enable_ext_clk" : false,
-  "int_clk_setting_MHz" : 10,
-  "start_delay" : 0,
-  "stop_delay" : 0,
-  "enable_event_length_stop" : true,
-  "pretrigger_samples" : 2047
-}
-```
-
-## VME Crate
-- device path
-  - sis1100 kernel module must be installed
-  - /dev/sis1100_00remote
-- addresses
-  - 0x20000000 - SIS3316 (SN-165)
-  - 0x70000000 - SIS3316 
-  - 0x60000000 - SIS3302
-  - 0x00000000 - A9660
-
-## Debugging Tools
-- most found in ~/Applications/field-utils/
-- WFD - ~/Applications/field-utils/wfd
-  - test programs that trigger and record a csv of data from WFDs
-  - loads local json files from `./config/`
-  - `./bin/sis_3302_0`
-  - `./bin/sis_3316_0`
-  - `./bin/sis_3316_1`
-- DIO - ~/Applications/field-utils/dio
-  - test programs for setting multiplexers and triggering
-  - adapt by lightly editing files in `./src`
-  - `./bin/trigger_test`
-  - `./bin/set_mux_ch`
-- VME - ~/Applications/field-utils/vme
-  - these can be useful for testing if WFDs are connecting or responding or if the crate is on at all
-  - can also use `dmesg | grep sis1100` to check if crate is on (check if last LINK status was up or down)
-  - `./bin/vme_read <hex-address>`
-  - `./bin/vme_read16 <hex-address>`
-    - needs to be used for Acromag
-- logs
-  - many (not all) log messages
-  - check `/var/log/g2field/vme-hw.log`
 
 # Front-End
 
 ## Operation
-
 This works for the absolute calibration fixed probes as well.  Just replace `fixed-probes` with `abs-fixed-probes`.
 
 #### Launching
@@ -355,3 +233,124 @@ gm2 -c fps_unpacker.fcl -s data/midas/run00112_00.mid.gz -o output/art/fps_run_0
 gm2 -c fps_analyzer.fcl -s output/art/fps_run_00112.root
 mv fps_analyzer.root output/plots/fps_freq_run_00112.root
 ```
+
+# Hardware
+
+## Multiplexer
+### Attributes
+- 24 channels
+  - 4 cables - power, db-9 dio, signal in, signal out
+  - detail
+    - configure using Acromag DIO
+    - bit mask for (31 - n) ==  channel n
+    - software classes - AcromagIp470a, MuxController, DioTrigger
+
+## pNMR Pulser
+### Attributes
+- LEMO
+  - trigger in - TTL pulse starts pi/2 pulse
+  - pulse out - pi/2 pulse sent to mux
+  - pulse in - probe signal in from mux
+  - digitizer - FID signal out to WFD
+  - Other I/O
+    - reference clock in
+      - 61.74 MHz
+      - used for pi/2 pulse and mixing down
+  - knobs
+    - pi/2 pulse - adjust length
+    - amplitude of reference signal -> pi/2 pulse amp
+  - switch
+     - internal vs external timing
+     - open to possible tuning of pi/2 pulse by FPGA sequencer
+
+## SIS 3316
+### Attributes
+- 16 channels
+  - 16 bits
+  - 10 V peak-to-peak range
+- sampling rate
+  - 10 MHz when clock ref input used
+  - adjustable internal oscillator
+  - 12.307 MHz when oscillator params (hs = 5, n1 =80)
+- LEMO panel
+  - first left column - clock in
+  - second left column - trigger in
+  - right column - corresponding output
+### Configuration
+```
+{
+  "base_address" : "0x20000000",
+  "enable_ext_trg" : true,
+  "enable_int_trg" : true,
+  "invert_ext_trg" : false,
+  "enable_ext_clk" : false,
+  "oscillator_hs" : 5,
+  "oscillator_n1" : 80,
+  "io_tap_delay" : 4128,
+  "set_voltage_offset" : true,
+  "dac_voltage_offset" : 32768,
+  "pretrigger_samples" : 6143
+}
+```
+
+## SIS 3302
+### Attributes
+- 8 channels
+  - 16 bits
+  - 20 V peak-to-peak
+- sampling rate
+  - several internal settings
+  - 10 MHz internal used
+- LEMO panel
+  - first left column - clock in
+  - second left column - trigger in
+  - right column - corresponding output
+### Configuration
+```
+{
+  "base_address" : "0x60000000",
+  "user_led_on" : true,
+  "invert_ext_lemo" : false,
+  "enable_int_stop" : true,
+  "enable_ext_lemo" : true,
+  "enable_ext_clk" : false,
+  "int_clk_setting_MHz" : 10,
+  "start_delay" : 0,
+  "stop_delay" : 0,
+  "enable_event_length_stop" : true,
+  "pretrigger_samples" : 2047
+}
+```
+
+## VME Crate
+- device path
+  - sis1100 kernel module must be installed
+  - /dev/sis1100_00remote
+- addresses
+  - 0x20000000 - SIS3316 (SN-165)
+  - 0x70000000 - SIS3316 
+  - 0x60000000 - SIS3302
+  - 0x00000000 - A9660
+
+## Debugging Tools
+- most found in ~/Applications/field-utils/
+- WFD - ~/Applications/field-utils/wfd
+  - test programs that trigger and record a csv of data from WFDs
+  - loads local json files from `./config/`
+  - `./bin/sis_3302_0`
+  - `./bin/sis_3316_0`
+  - `./bin/sis_3316_1`
+- DIO - ~/Applications/field-utils/dio
+  - test programs for setting multiplexers and triggering
+  - adapt by lightly editing files in `./src`
+  - `./bin/trigger_test`
+  - `./bin/set_mux_ch`
+- VME - ~/Applications/field-utils/vme
+  - these can be useful for testing if WFDs are connecting or responding or if the crate is on at all
+  - can also use `dmesg | grep sis1100` to check if crate is on (check if last LINK status was up or down)
+  - `./bin/vme_read <hex-address>`
+  - `./bin/vme_read16 <hex-address>`
+    - needs to be used for Acromag
+- logs
+  - many (not all) log messages
+  - check `/var/log/g2field/vme-hw.log`
