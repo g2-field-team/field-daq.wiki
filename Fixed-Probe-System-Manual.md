@@ -183,16 +183,16 @@ Hopefully one of these provides a useful clue when things have gone wrong.
 ## Launching
 No launch scripts currently.  That will come later after merging different field DQMs.  For now, the preference is to launch the node server and dqm separately in screens.  **Note: these instructions will change.** After logging in to g2field-fe2:
 ```
-cd ~/Applications/field-daq/common/src/art/
+cd ~/gm2Dev/gm2Dev_v7_05_00
 source localProducts*/setup
 . mrb s
 
 cd srcs/gm2dqm/node
 screen -S g2-field.fps-node
-node indexFixedProbe.js
+node indexFixedProbes.js
 screen -d g2-field.fps-node
 
-cd ~/Applications/field-daq/common/fcl
+cd ~/Applications/field-daq/common/src/fcl
 screen -S g2-field.fps-publisher
 gm2 -c fps_pub_online.fcl
 screen -d g2-field.fps-publisher
