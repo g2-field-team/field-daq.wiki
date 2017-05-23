@@ -2,41 +2,45 @@
 ## Bartington Mag690 magnetometer
 <http://www.bartington.com/presentation/mag690-low-cost-three-axis-magnetic-field-sensor>
 ## Power supply/conditioning unit (PS/CU)
-With the power entry header on the left side, the connections on the headers (read in the standard left-right, top-bottom way) are:  
+With the power entry header on the left side, the connections on the headers (read in the standard left-right, top-bottom way) are: 
+***
 **Power entry header:**  
-1 +12 V  
-2 -12 V  
-3 PWR GND  
+1. +12 V  
+2. -12 V  
+3. PWR GND
+***
 **Fluxgate input header:**  
-1 +12 V  
-2 X1 in  
-3 +12 V  
-4 Y1 in  
-5 -12 V  
-6 Z1 in  
-7 -12 V  
-8 X2 in  
-9 PWR GND  
-10 Y2 in  
-11 PWR GND  
-12 Z2 in  
-13 SIG GND 1  
-14 SIG GND 2  
+1. +12 V  
+2. X1 in  
+3. +12 V  
+4. Y1 in  
+5. -12 V  
+6. Z1 in  
+7. -12 V  
+8. X2 in  
+9. PWR GND  
+10. Y2 in  
+11. PWR GND  
+12. Z2 in  
+13. SIG GND 1  
+14. SIG GND 2 
+*** 
 **Output header:**  
-1 Y1 DC out  
-2 Y1 AC out  
-3 Z1 DC out  
-4 X1 AC out  
-5 Z1 AC out  
-6 X1 DC out  
-7 X2 AC out  
-8 SIG GND 1  
-9 X2 DC out  
-10 SIG GND 2  
-11 Y2 DC out  
-12 Z2 DC out  
-13 Y2 AC out  
-14 Z2 AC out  
+1. Y1 DC out  
+2. Y1 AC out  
+3. Z1 DC out  
+4. X1 AC out  
+5. Z1 AC out  
+6. X1 DC out  
+7. X2 AC out  
+8. SIG GND 1  
+9. X2 DC out  
+10. SIG GND 2  
+11. Y2 DC out  
+12. Z2 DC out  
+13. Y2 AC out  
+14. Z2 AC out 
+***
 
 ## National Instruments PCIe-6259 ADC
 <http://sine.ni.com/nips/cds/view/p/lang/en/nid/201814>
