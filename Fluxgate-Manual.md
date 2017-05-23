@@ -75,7 +75,7 @@ Support for NI DAQmxBase is at <http://zone.ni.com/reference/en-XX/help/370471AE
 Defines internal ("hidden") parameters, and (for the time being) the fluxgate data struct.
 
 ## MIDAS frontend
-### ODB
+### [ODB](https://github.com/g2-field-team/field-daq/wiki/Fluxgate-ODB-structure)
 ### DAQ parameters
 
 # DQM
