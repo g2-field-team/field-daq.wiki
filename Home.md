@@ -22,6 +22,7 @@ Welcome to the field-daq wiki!
 - [Midas SQL Data Base Operations]
 - [Midas Custom Page Setup]
 
-## Frontend Manuals
+## System Manuals
 - [Absolute Probe and Test-magnet Platform]
 - [Fixed Probes](https://github.com/g2-field-team/field-daq/wiki/Fixed-Probe-Manual)
+- [Fluxgates](https://github.com/g2-field-team/field-daq/wiki/Fluxgate-Manual)
