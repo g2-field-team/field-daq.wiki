@@ -69,6 +69,11 @@ Makefile lib is
 
 Support for NI DAQmxBase is at <http://zone.ni.com/reference/en-XX/help/370471AE-01/>.
 
+
+## Includes
+#*field-daq/common/src/frontends/include/fluxgate_utils.hh*
+Defines internal ("hidden") parameters, and (for the time being) the fluxgate data struct.
+
 ## MIDAS frontend
 ### ODB
 ### DAQ parameters
