@@ -4,7 +4,7 @@ The surface coils are controlled by driver boards which sit in crates. Each crat
 
 Upon bootup, each beaglebone runs its setup scripts and then starts running the python script that communicates with the frontend. Every minute it checks that this python script is still running and if it has crashed for some reason, it restarts it.
 
-If for some reason you need access to a beaglebone or you need to start scripts manually, ssh to the beaglebone by `ssh -R root@192.168.2.2#` where #=1-6. The setup scripts, located in the root directory, are `SetIO.sh` and `SetupAll.sh`, which must be run in that order. You can check whether the python script is running by `ps auxw | grep beagle`. You are looking for something like "beaglebone#zmqworker" and if not start it by running `python beaglebone_#.py`. Note that if the frontend hasn't been initialized, you'll see error messages about not being able to connect to some ports. This should stop once the frontend is initialized.
+If for some reason you need access to a beaglebone or you need to start scripts manually, ssh to the beaglebone by `ssh root@192.168.2.2#` where #=1-6. The setup scripts, located in the root directory, are `SetIO.sh` and `SetupAll.sh`, which must be run in that order. You can check whether the python script is running by `ps auxw | grep beagle`. You are looking for something like "beaglebone#zmqworker". If it is not running, start it with `python beaglebone_#.py`. Note that if the frontend hasn't been initialized, you'll see error messages about not being able to connect to some ports. This should stop once the frontend is initialized.
 
 # Coil/Crate Layout
 
