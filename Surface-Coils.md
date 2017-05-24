@@ -8,7 +8,7 @@ If for some reason you need access to a beaglebone or you need to start scripts 
 
 # Coil/Crate Layout
 
-The hardware layout (how the 200 coils map to the driver boards) is stored in the odb under "/Settings/Hardware/Surface Coils/". The data is also stored on g2field-be at `~/Applications/field-daq/online/SurfaceCoilConfiguration/JsonFiles/HardwareLayout.json`. In the case that something changes about the layout, this json file needs to be updated. Then while in the python environment (type `pyenv`) run `python ~/Applications/field-daq/online/SurfaceCoilConfiguration/SetODBHardware.py`. Because the hardware layout is read by the frontend during its initialization process, the surface coil frontend will need to be restarted for changes to take effect.
+The hardware layout (how the 200 coils map to the driver boards) is stored in the odb under "/Settings/Hardware/Surface Coils/". The data is also stored on g2field-be at `~/Applications/field-daq/online/SurfaceCoilConfiguration/JsonFiles/HardwareLayout.json`. In the case that something changes about the layout, this json file needs to be updated. Then while in the python environment (type `pyenv`) run `python ~/Applications/field-daq/online/SurfaceCoilConfiguration/SetODBHardware.py` to update the ODB. Because the hardware layout is read by the frontend during its initialization process, the surface coil frontend will need to be restarted for changes to take effect.
 
 # Setting Currents
 
