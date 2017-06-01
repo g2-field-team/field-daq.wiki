@@ -39,19 +39,24 @@ If anyone of them is not running, use the start-button in the "Commands" column 
 2.If the trolley run does not stop, inform the next shift to wait until the end of trolley run before starting the next run. 
 
 ### Guides for starting/stopping front-ends
+* Start a front-end
+
 1.Do not start/stop front-ends during a run. Always stop the run and then start/stop front-ends.
 
 2.From the Midas "Status" page, navigate to "Program" page.
 
 3.Click the "Start xxx" button in the "Commands" column. 
 
-4.Wait until the indicator in the "Running on host" column turns green. If an error message pops up, disregard and click "OK".
+4.Wait until the indicator in the "Running on host" column turns Green. If an error message pops up, disregard and click "OK".
 
 5.Navigate back to the "Status" page, watch the "Status" of the corresponding equipment. If the color is Purple, it is finishing the remaining initialization. Refresh after a few second and see if it turns Green. If it does not turn Green after 1 minute or turns Red, start trouble shooting or call experts.
 
 6.After the "Status" of that equipment turns Green, proceed to starting a run if needed.
 
-7. Form of equipment name and front-end (Program) name mapping.
+7.Watch for Error messages on the "Status" page. If there are any, navigate to the "Messages" page for details. 
+
+8.Form of equipment name and front-end (Program) name mapping.
+
 |Equipment Name   | Front-end (Program) Name|
 
 |Fixed Probes     | Fixed Probes            |
@@ -68,13 +73,70 @@ If anyone of them is not running, use the start-button in the "Commands" column 
 
 |Monitor          | Monitor                 |
 
-### Guides for starting/stopping DQM programs 
-### Guides for starting/stopping a normal run
-### Guides for starting/stopping a trolley run
+* Stop a front-end
 
+1.Do not start/stop front-ends during a run. Always stop the run and then start/stop front-ends.
+
+2.From the Midas "Status" page, navigate to "Program" page.
+
+3.Click the "Stop xxx" button in the "Commands" column. 
+
+4.Wait until the indicator in the "Running on host" column turns Red.
+
+5.Navigate back to the "Status" page, watch the "Status" of the corresponding equipment. It should also turns Red.
+
+6.Watch for Error messages on the "Status" page. If there are any, navigate to the "Messages" page for details. 
+
+### Guides for starting/stopping DQM programs 
+* Start a DQM program
+
+1.From the Midas "Status" page, navigate to "Program" page.
+
+2.Click the "Start xxx" button in the "Commands" column in the row of DQM you want to start. 
+
+3.Wait until the indicator in the "Running on host" column turns Green. If an error message pops up, disregard and click "OK".
+
+4.Check the DQM web page, the "Connection indicator" (3 rows of lines at the left end of the second navigation bar) are "Blue and connected". If the program does not start or the "Connection indicator" is still indicating disconnected (Red and disconnected), refer to the Trouble Shooting page for further guides or call experts for assistance.
+
+* Stop a DQM program
+
+1.From the Midas "Status" page, navigate to "Program" page.
+
+2.Click the "Stop xxx" button in the "Commands" column in the row of DQM you want to stop. 
+
+3.Wait until the indicator in the "Running on host" column turns Red. 
+
+4.Check the DQM web page, the "Connection indicator" (3 rows of lines at the left end of the second navigation bar) are "Red and disconnected".
+
+### Guides for starting/stopping a normal run
+* Start a normal run
+
+1.Check if all the required front-ends are On. If not, start the ones that are Off. Follow "Guides for starting/stopping DQM programs"
+
+2.Click the "Start" button on the Midas "Status" page. Another page will pop up. Fill the form, and click "OK". Remember to check boxes for the front-ends that are On.
+
+3.Watch for the run status. After a few seconds, the "Run status" indicator should say "Run xxx Running" and turns Green. If not, start trouble shooting or call experts.
+
+4.Watch for Error messages on the "Status" page. If there are any, navigate to the "Messages" page for details. 
+
+* Stop a normal run
+
+1.Check if the Run is still running. If the run stops by itself, check the error messages on the "Messages" page. Start trouble shooting and call experts.
+
+2.Click the "Stop" button on the Midas "Status" page.
+
+3.Watch for the run status. After a few seconds, the "Run status" indicator should say "Run xxx Stopped" and turns Red. If not, start trouble shooting or call experts. It may be stuck in the "Stopping" status. 
+
+4.Watch for Error messages on the "Status" page. If there are any, navigate to the "Messages" page for details. 
+
+### Guides for starting/stopping a trolley run
+Coming soon
 
 ## Quick guide for trouble shooting
+Coming soon
 
 ## User's guide in depth
+Coming soon
 
 ## User's guide for experts
+Coming soon
