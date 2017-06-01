@@ -53,12 +53,19 @@ If anyone of them is not running, use the start-button in the "Commands" column 
 
 7. Form of equipment name and front-end (Program) name mapping.
 |Equipment Name   | Front-end (Program) Name|
+
 |Fixed Probes     | Fixed Probes            |
+
 |TrolleyInterface | Trolley Interface       |
+
 |GalilFermi       | Galil Motion Control    |
+
 |Surface Coils    | Surface Coils           |
+
 |PS Feedback      | PS Feedback             |
+
 |Fluxgate         | Fluxgate                |
+
 |Monitor          | Monitor                 |
 
 ### Guides for starting/stopping DQM programs 
