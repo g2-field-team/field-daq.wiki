@@ -11,7 +11,7 @@ If any of them are not On (Green), Stop the run and navigate to the "Program" pa
 * Fixed Probes
 If not, use the start-buttons in the "Commands" column to start the corresponding front-end. After clicked the start-button, the indicator in the "Running on host" will turn Yellow and start to count down. After a few seconds, the indicator will turn Green, which means it is running normally. If it turns back to Red again, refer to the Trouble Shooting page for further guides or call experts for assistance. 
 
-3. Check the running status. 
+3.Check the running status. 
 * The rule of thumb is "Whenever the magnetic field is ON, the field DAQ is running." Therefore, if at the beginning of this shift the field is ON but the field DAQ is not running, start a Run. Refer to "Guides for starting a run" for detailed guides.
 * If Midas is running, stop the current run and start a new run. (If the magnetic field if Off, do not start a new run.)
 ### During shift
