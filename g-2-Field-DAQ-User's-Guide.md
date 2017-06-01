@@ -6,7 +6,7 @@
 * Screen 2: DQM pages for g2-field [g2be2:3333/fpsRing](http://g2be2:3333/fpsRing) and [g2be2:3333/trolleyOverview](http://g2be2:3333/trolleyOverview). If not, open two tabs at the web browser (Chromium) and navigate to [g2be2:3333/fpsRing](http://g2be2:3333/fpsRing) and [g2be2:3333/trolleyOverview](http://g2be2:3333/trolleyOverview)
 * Screen 3: [Field DAQ Elog Page](https://muon.npl.washington.edu/elog/g2/Field+DAQ/). If not, open one tab at the web browser (Chromium) for it.
 
-2.Navigate to the "Program" page using the Program-button on the "Status" page. Check whether "Logger" and "mserver" are running (Green). If not, use the start-button in the "Commands" column to start them. The corresponding indicator in the "Running on host" column will turn Green almost immediately.   
+2.Navigate to the [Program](http://g2field-be:8080/?cmd=Programs) page using the Program-button on the [Status](http://g2field-be:8080) page. Check whether "Logger" and "mserver" are running (Green). If not, use the start-button in the "Commands" column to start them. The corresponding indicator in the "Running on host" column will turn Green almost immediately.   
 
 3.At the [Field DAQ Elog Page](https://muon.npl.washington.edu/elog/g2/Field+DAQ/), find the most recent entry "Front-end and dqm configuration, (Date), (Manager)". It contains two tables showing at that moment which front-ends and dqm programs are required. Reply to that Elog entry with the form filled (third column).
 
