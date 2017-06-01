@@ -4,8 +4,18 @@
 1.Check whether the pages are opened at g-2-cr-03
 * Screen 1: Midas status page for g2-field `g2field-be:8080`. If not, navigate the web browser (Chromium) to `g2field-be:8080`
 * Screen 2: DQM pages for g2-field `g2be2:3333/fpsRing` and `g2be2:3333/trolleyOverview`. If not, open two tabs at the web browser (Chromium) and navigate to `g2be2:3333/fpsRing` and `g2be2:3333/trolleyOverview`
+2.Check whether the following front-ends are running, i.e. check whether the following items are On (Green) in the Equipment list of the Midas "Status" page
+* Fixed Probes
+If any of them are not On (Green), Stop the run and navigate to the "Program" page. Check whether the following programs are On (Green) in the "Running on host" column.
+* Fixed Probes
+If not, use the start-buttons in the "Commands" column to start the corresponding front-end. After clicked the start-button, the indicator in the "Running on host" will turn Yellow and start to count down. After a few seconds, the indicator will turn Green, which means it is running normally. If it turns back to Red again, refer to the Trouble Shooting page for further guides or call experts for assistance. 
+3. Check the running status. 
+* The rule of thumb is "Whenever the magnetic field is ON, the field DAQ is running." Therefore, if at the beginning of this shift the field is ON but the field DAQ is not running, start a Run. Refer to "Guides for starting a run" for detailed guides.
+* If Midas is running, stop the current run and start a new run. (If the magnetic field if Off, do not start a new run.)
 ### During shift
 ### End of shift
+### Guides for starting a run
+### Guides for stopping a run
 
 ## Quick guide for trouble shooting
 
