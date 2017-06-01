@@ -39,7 +39,29 @@ If anyone of them is not running, use the start-button in the "Commands" column 
 2.If the trolley run does not stop, inform the next shift to wait until the end of trolley run before starting the next run. 
 
 ### Guides for starting/stopping front-ends
-### Guides for starting/stopping DQM programs
+1.Do not start/stop front-ends during a run. Always stop the run and then start/stop front-ends.
+
+2.From the Midas "Status" page, navigate to "Program" page.
+
+3.Click the "Start xxx" button in the "Commands" column. 
+
+4.Wait until the indicator in the "Running on host" column turns green. If an error message pops up, disregard and click "OK".
+
+5.Navigate back to the "Status" page, watch the "Status" of the corresponding equipment. If the color is Purple, it is finishing the remaining initialization. Refresh after a few second and see if it turns Green. If it does not turn Green after 1 minute or turns Red, start trouble shooting or call experts.
+
+6.After the "Status" of that equipment turns Green, proceed to starting a run if needed.
+
+7. Form of equipment name and front-end (Program) name mapping.
+|Equipment Name   | Front-end (Program) Name|
+|Fixed Probes     | Fixed Probes            |
+|TrolleyInterface | Trolley Interface       |
+|GalilFermi       | Galil Motion Control    |
+|Surface Coils    | Surface Coils           |
+|PS Feedback      | PS Feedback             |
+|Fluxgate         | Fluxgate                |
+|Monitor          | Monitor                 |
+
+### Guides for starting/stopping DQM programs 
 ### Guides for starting/stopping a normal run
 ### Guides for starting/stopping a trolley run
 
