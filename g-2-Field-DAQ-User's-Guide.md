@@ -2,7 +2,7 @@
 ## Quick guide for shifters
 ### Begin of shift
 1.Check whether the following pages are opened at g-2-cr-03
-* Screen 1: Midas status page for g2-field `g2field-be:8080`. If not, navigate the web browser (Chromium) to `g2field-be:8080`
+* Screen 1: Midas status page for g2-field [g2field-be:8080](g2field-be:8080). If not, navigate the web browser (Chromium) to [g2field-be:8080](g2field-be:8080)
 * Screen 2: DQM pages for g2-field `g2be2:3333/fpsRing` and `g2be2:3333/trolleyOverview`. If not, open two tabs at the web browser (Chromium) and navigate to `g2be2:3333/fpsRing` and `g2be2:3333/trolleyOverview`
 * Screen 3: [Field DAQ Elog Page](https://muon.npl.washington.edu/elog/g2/Field+DAQ/). If not, open one tab at the web browser (Chromium) for it.
 
