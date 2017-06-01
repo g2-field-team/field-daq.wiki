@@ -29,9 +29,11 @@ If anyone of them is not running, use the start-button in the "Commands" column 
 * Data rates of front-ends. The normal values are listed in the "Shift check list".
 * Disk Level. If the Disk Level is >90%, call experts.
 
-2. Be prepared to start/stop runs as other peole request. Follow "Guides for starting/stopping a normal run".
+2.Be prepared to start/stop runs as other peole request. Follow "Guides for starting/stopping a normal run".
 
-3. Start a trolley run if scheduled. Follow "Guides for starting/stopping a trolley run".
+3.Start a trolley run if scheduled. Follow "Guides for starting/stopping a trolley run".
+
+4.Check the "Messages" page regularly and search for error messages. If there are any error messages, inspect and start trouble shooting.
 
 ### End of shift
 1.Re-check the front-end status, run status and DQM status. Follow this instructions for "Begin of shift". Inform the next shift any abnormal behaviors. 
