@@ -8,7 +8,7 @@
 
 2.Navigate to the "Program" page using the Program-button on the "Status" page. Check whether "Logger" and "mserver" are running (Green). If not, use the start-button in the "Commands" column to start them. The corresponding indicator in the "Running on host" column will turn Green almost immediately.   
 
-3.At the [Field DAQ Elog Page](https://muon.npl.washington.edu/elog/g2/Field+DAQ/), find the entry "Front-end and dqm configuration, (Date), (Manager)". It contains two tables showing at that moment which front-ends and dqm programs are required. Reply to that Elog entry with the form filled (third column).
+3.At the [Field DAQ Elog Page](https://muon.npl.washington.edu/elog/g2/Field+DAQ/), find the most recent entry "Front-end and dqm configuration, (Date), (Manager)". It contains two tables showing at that moment which front-ends and dqm programs are required. Reply to that Elog entry with the form filled (third column).
 
 4.Check whether the required front-ends in the "Front-end and dqm configuration" are running, i.e. check whether they are On (Green) in the Equipment list of the Midas "Status" page
 
