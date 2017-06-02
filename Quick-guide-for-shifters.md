@@ -1,0 +1,9 @@
+# g2 Field DAQ User's Guide
+## Quick guide for shifters
+### Begin of shift
+### During shift
+### End of shift
+### Guides for starting/stopping front-ends
+### Guides for starting/stopping DQM programs 
+### Guides for starting/stopping a normal run
+### Guides for starting/stopping a trolley run
