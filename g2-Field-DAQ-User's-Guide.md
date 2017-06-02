@@ -1,4 +1,4 @@
-# g-2 Field DAQ User's Guide
+# g2 Field DAQ User's Guide
 ## Quick guide for shifters
 ### Begin of shift
 1.Check whether the following pages are opened at g-2-cr-03
