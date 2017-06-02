@@ -3,7 +3,7 @@
 ### Guides for starting/stopping a normal run
 * Start a normal run
 
-1.Check if all the required front-ends are On. If not, start the ones that are Off. Follow "Guides for starting/stopping DQM programs"
+1.Check if all the required front-ends are On. If not, start the ones that are Off. Follow "Guides for starting/stopping frontends"
 
 2.Click the "Start" button on the Midas "Status" page. Another page will pop up. Fill the form, and click "OK". Remember to check boxes for the front-ends that are On.
 
