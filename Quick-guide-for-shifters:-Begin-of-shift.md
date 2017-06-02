@@ -1,3 +1,5 @@
+# [g2 Field DAQ User's Guide](https://github.com/g2-field-team/field-daq/wiki/g2-Field-DAQ-User's-Guide)
+## [Quick guide for shifters](https://github.com/g2-field-team/field-daq/wiki/Quick-guide-for-shifters)
 ### Begin of shift
 1.Check whether the following pages are opened at g-2-cr-03
 * Screen 1: Midas status page for g2-field [g2field-be:8080](http://g2field-be:8080). If not, navigate the web browser (Chromium) to [g2field-be:8080](http://g2field-be:8080)
