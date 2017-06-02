@@ -2,6 +2,7 @@
 ## [Quick guide for shifters](https://github.com/g2-field-team/field-daq/wiki/Quick-guide-for-shifters)
 ### Guides for starting/stopping a trolley run
 * Preparation before a trolley run
+
 1.Check whether the "TrolleyInterface" and "GalilFermi" are On (Green) in the "Status" page. If not, follow "Guides for starting/stopping front-ends" to start them. If they cannot be successfully started, start trouble shooting or call experts.
 
 2.Check whether the "Trolley DQM" is On (Green) on the "Program" page. If not, follow "https://github.com/g2-field-team/field-daq/wiki/Quick-guide-for-shifters:-Starting-stopping-DQM-programs" to start it. If they cannot be successfully started, start trouble shooting or call experts.
