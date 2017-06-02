@@ -1,7 +1,7 @@
 # g2 Field DAQ User's Guide
 ## Quick guide for shifters
 ### [Begin of shift](https://github.com/g2-field-team/field-daq/wiki/Quick-guide-for-shifters:-Begin-of-shift)
-### During shift
+### [During shift](https://github.com/g2-field-team/field-daq/wiki/Quick-guide-for-shifters:-During-shift)
 ### End of shift
 ### Guides for starting/stopping front-ends
 ### Guides for starting/stopping DQM programs 
